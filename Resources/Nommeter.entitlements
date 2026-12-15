@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- macOS App Sandbox: the OS enforces everything below. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- User-selected imports, exports and source folders. -->
+    <key>com.apple.security.files.user-selected.read-write</key>
+    <true/>
+    <!-- Remember source folders picked in Accounts using read-only bookmarks. -->
+    <key>com.apple.security.files.bookmarks.app-scope</key>
+    <true/>
+    <key>com.apple.security.temporary-exception.files.home-relative-path.read-write</key>
+    <array>
+        <string>/Library/Caches/local.nommeter.widgets/</string>
+        <string>/.claude/nommeter/settings/</string>
+        <!-- Only the request folder: the app touches refresh-request here to ask the optional agy companion for
+             new numbers. The companion's script lives elsewhere, so nothing the app can write is ever run. -->
+        <string>/.gemini/nommeter/requests/</string>
+    </array>
+    <!-- No network entitlement is granted, so the app cannot open any connection. -->
+    <!-- Read-only access to these folders only (not ~/.codex/auth.json, not your code). -->
+    <key>com.apple.security.temporary-exception.files.home-relative-path.read-only</key>
+    <array>
+        <string>/.codex/sessions/</string>
+        <string>/.codex/archived_sessions/</string>
+        <string>/.claude/projects/</string>
+        <string>/.workbuddy-ai/projects/</string>
+        <!-- OpenCode session database, queried for usage metadata and counts. -->
+        <string>/.local/share/opencode/</string>
+        <string>/.copilot/session-state/</string>
+        <string>/.qwen/projects/</string>
+        <string>/.qwen/usage/</string>
+        <string>/.gemini/tmp/</string>
+        <string>/.dsh/sessions/</string>
+        <string>/.kimi/sessions/</string>
+        <string>/.kimi-code/sessions/</string>
+        <string>/.gemini/antigravity/brain/</string>
+        <string>/.gemini/antigravity-cli/brain/</string>
+        <string>/.gemini/antigravity-ide/brain/</string>
+        <!-- Written by the optional agy CLI companion: limit percentages and reset times. -->
+        <string>/.gemini/nommeter/</string>
+        <!-- Written by the nommeter-limits mod inside Claude Code: limit percentages and reset times. -->
+        <string>/.claude/nommeter/</string>
+    </array>
+</dict>
+</plist>

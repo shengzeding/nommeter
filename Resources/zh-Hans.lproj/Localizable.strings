@@ -1,0 +1,1159 @@
+"Language" = "语言";
+"System language" = "跟随系统";
+"Nommeter · Usage & Settings" = "Nommeter · 用量与设置";
+"Section" = "页面";
+"Daily usage" = "每日用量";
+"Advanced stats" = "高级统计";
+"Reports" = "报告";
+"Settings" = "设置";
+"Appearance" = "外观";
+"Menu panel skin" = "面板配色";
+"Quota display" = "额度样式";
+"Dial layout" = "表盘布局";
+"Side by side" = "并排表盘";
+"Concentric" = "同心表盘";
+"Classic bars" = "经典额度条";
+"System" = "系统默认";
+"Desk Journal" = "桌面手账";
+"Cream Candy" = "奶油糖果";
+"Pixel Pocket" = "口袋像素";
+"Moon Jelly" = "月光水母";
+"Ink & Paper" = "纸墨";
+"Sakura Soda" = "樱花汽水";
+"Sea Glass" = "海玻璃";
+"Apricot Picnic" = "杏子野餐";
+"Bluebell Mist" = "蓝铃薄雾";
+"Pistachio Milk" = "开心果牛奶";
+"Rosewood Cocoa" = "玫瑰可可";
+"Night" = "夜色";
+"Menu bar" = "菜单栏";
+"Show limits for" = "菜单栏显示的账号";
+"Automatic" = "自动";
+"Expand activity calendar" = "展开活动日历";
+"Claude limits" = "Claude 额度";
+"Collect limits from" = "额度来源";
+"Uses limits already reported by Claude Code sessions. Model-specific weekly limits may be unavailable." = "读取 Claude Code 会话自带的额度数据，可能不含单模型周额度。";
+"The Claude mod also asks Anthropic for limits every 15 minutes while a Claude Code session is active." = "Claude Code 运行期间，插件每 15 分钟向 Anthropic 查询一次额度。";
+"Local session only" = "仅本地会话";
+"Session + periodic lookup" = "本地会话 + 定期查询";
+"Open at login" = "登录时打开";
+"Open at Login" = "登录时打开";
+"needs approval in System Settings > General > Login Items" = "请在“系统设置 → 通用 → 登录项”中允许";
+"not found (run the installed copy in ~/Applications)" = "未找到应用，请运行 ~/Applications 中的已安装版本";
+"unknown" = "未知";
+"Range" = "范围";
+"Date" = "日期";
+"Show" = "筛选";
+"All providers" = "全部来源";
+"Codex · All accounts" = "Codex · 全部账号";
+"Reading local logs…" = "正在读取日志…";
+"No recorded usage in the completed days" = "截至昨天暂无用量记录";
+"No recorded usage" = "暂无用量记录";
+"Responses" = "回复数";
+"Tokens" = "Token";
+"tokens" = "Token";
+"active days" = "活跃天数";
+"Hourly estimated cost" = "每小时费用";
+"Time" = "时间";
+"Provider" = "来源";
+"Active days" = "活跃天数";
+"Input from cache" = "缓存命中占比";
+"By model" = "按模型";
+"Unpriced" = "暂无定价";
+"Cost change waterfall" = "费用变化拆解";
+"Response cost concentration" = "费用集中度";
+"Prior" = "上期";
+"Latest" = "本期";
+"Output" = "输出";
+"Component" = "构成";
+"From" = "起点";
+"To" = "终点";
+"Break down change in" = "指标";
+"No model changed by at least one cent." = "各模型费用变化均不足 $0.01。";
+"Ranked response share" = "按费用排序的回复占比";
+"Cost share" = "费用占比";
+"Responses, most expensive first" = "回复占比（费用从高到低）";
+"Cumulative cost" = "累计费用";
+"Top 10% breakdown" = "费用前 10% 回复明细";
+"No priced spend in this period." = "本期暂无已定价用量。";
+"Change in daily cost" = "每日费用趋势";
+"Theil–Sen trend · historical estimate" = "Theil–Sen 趋势";
+"Day" = "日期";
+"Cost distribution by weekday" = "按星期费用分布";
+"25th percentile" = "第 25 百分位";
+"75th percentile" = "第 75 百分位";
+"Weekday" = "星期";
+"Median" = "中位数";
+"Dots show individual days, diamonds show medians. Shaded bands show the middle 50% when a weekday has at least 4 observations." = "圆点为单日费用，菱形为中位数；某星期满 4 天记录后，色带显示中间 50% 区间。";
+"Period" = "周期";
+"Containing" = "日期";
+"No recorded usage in this period" = "本期暂无用量记录";
+"Shareable report" = "用量报告";
+"Save PNG…" = "保存 PNG…";
+"Could not save report" = "无法保存报告";
+"OK" = "确定";
+"Busiest day" = "最忙的一天";
+"Cost peak" = "单日最高费用";
+"After midnight" = "凌晨占比";
+"Token share · 00:00–06:00" = "00:00–06:00 Token 占比";
+"Period comparison available when both complete periods are covered by the saved history." = "拥有两个完整周期的记录后即可对比。";
+"Your rhythm" = "每日节奏";
+"ACTIVITY · EACH CELL IS ONE DAY" = "活动日历 · 每格一天";
+"Fewer tokens" = "少";
+"More" = "多";
+"Activity calendar" = "活动日历";
+"Daily tokens" = "每日 Token";
+"Measure" = "指标";
+"Account" = "账号";
+"Cycle" = "周期";
+"Waiting for a recorded 5-hour quota snapshot." = "等待第一条 5 小时额度记录。";
+"Minutes" = "分钟";
+"Median used" = "用量中位数";
+"Used" = "已用";
+"Indigo dots show observed usage. Teal shows the median and middle 50% where at least 4 earlier cycles were observed." = "蓝点为实际用量；满 4 个历史周期后，青色带显示中位数与常见区间。";
+"Missing observations are left blank. Local history covers up to 90 days." = "无记录时段留空，额度历史最多保留 90 天。";
+"Re-read the logs" = "刷新";
+"Offline" = "离线";
+"Usage & Settings…" = "用量与设置…";
+"Quit Nommeter" = "退出 Nommeter";
+"Last quota update from this account" = "上次额度更新";
+"Local session" = "本地会话";
+"Waiting for a Claude Code session to report limits. Enable the nommeter-limits mod if needed." = "等待 Claude Code 上报额度。如未安装，请先启用 nommeter-limits 插件。";
+"Cost" = "费用";
+"Activity · 20 weeks" = "近 20 周活动";
+"Preview · Codex" = "预览 · Codex";
+"Today" = "今天";
+"7 days" = "7 天";
+"30 days" = "30 天";
+"All" = "全部";
+"Unknown account" = "未关联账号";
+"Weekly" = "每周";
+"Monthly" = "每月";
+"Yearly" = "每年";
+"Uncached input" = "未缓存输入";
+"Cache read" = "缓存读取";
+"Cache write · 5 min" = "缓存写入（5 分钟）";
+"Cache write · 1 hour" = "缓存写入（1 小时）";
+"Reset time unavailable" = "重置时间未知";
+"Not started" = "未开始";
+"Reset" = "已重置";
+"just now" = "刚刚";
+"Session" = "会话";
+"5h" = "5h";
+"Quota" = "额度";
+"Activity" = "活动";
+"5 hours" = "5 小时";
+"No quota observations yet" = "暂无额度数据";
+"Reset due" = "已到重置时间";
+"Open Nommeter to load activity" = "打开 Nommeter 加载活动数据";
+"12 weeks of activity. Brighter squares indicate more tokens." = "近 12 周活动，颜色越深表示 Token 越多。";
+"Compare 5-hour and weekly limits across Codex, Claude and Antigravity." = "查看 Codex、Claude 和 Antigravity 的 5 小时与每周额度。";
+"See 12 weeks of local AI coding activity." = "查看近 12 周的本地 AI 编程活动。";
+"English" = "English";
+"Simplified Chinese" = "简体中文";
+"Pet the kitten" = "摸摸小猫";
+
+"Double-decker Biscuit Tin" = "双层饼干铁盒";
+"Your menu bar account’s 5-hour and weekly quota in two layers of bear biscuits." = "上层 5 小时、下层每周额度，跟随菜单栏所选账号。";
+
+/* Menu panel */
+"No limits found yet." = "暂未找到额度数据。";
+"Updated %@" = "%@更新";
+"Collapse" = "收起";
+"Expand" = "展开";
+"%ld%% left" = "剩余 %ld%%";
+"Remaining quota matches an even pace." = "消耗刚好匀速";
+"Remaining quota is %ld percentage points above an even pace." = "比匀速多剩 %ld%%";
+"Remaining quota is %ld percentage points below an even pace." = "比匀速少剩 %ld%%";
+"Est. empty in %@" = "预计 %@后用完";
+"On pace" = "刚好匀速";
+"Room to spare" = "余量充足";
+"As of %@ · %@" = "%1$@更新 · %2$@";
+"Since %@" = "自 %@ 起";
+
+/* Report poster */
+"In progress" = "进行中";
+"Completed period" = "已结束";
+"%@ · Records %@ – %@ · Local time" = "%@ · %@ – %@ · 本地时间";
+"WEEKLY REPORT" = "每周报告";
+"MONTHLY REPORT" = "月度报告";
+"YEARLY REPORT" = "年度报告";
+"Models that shaped this week" = "本周常用模型";
+"Models that shaped this month" = "本月常用模型";
+"Models that shaped this year" = "本年常用模型";
+"Cost change vs previous weekly period · %@" = "较上周 %@";
+"Cost change vs previous monthly period · %@" = "较上月 %@";
+"Cost change vs previous yearly period · %@" = "较上年 %@";
+
+/* Daily usage */
+"%@ / week" = "%@ / 周";
+
+/* Advanced stats */
+"%@ vs %@" = "%@ 对比 %@";
+"This comparison needs %ld complete days of history for this selection." = "对比至少需要 %ld 天完整记录。";
+"The top %@ of %@ priced responses account for %@ of estimated cost." = "共 %2$@ 条已定价回复，最高的 %1$@ 条占总费用的 %3$@。";
+
+/* Usage comparison */
+"No recorded usage in the previous %ld days." = "此前 %ld 天暂无用量记录。";
+
+/* Quota history */
+"Resets %@ · %ld observed time bins" = "重置于 %@ · %ld 条记录";
+"%@%% used · %ld prior cycles" = "已用 %@%% · %ld 个历史周期";
+"Dots show observed usage. No time bin has 4 comparable earlier cycles yet (%ld earlier cycles recorded)." = "蓝点为实际用量。满 4 个历史周期后显示常见区间（当前 %ld 个）。";
+
+/* Annual calendar */
+"Weeks start on %@ · Outlined days are outside recorded coverage" = "每周始于%@ · 空心格无记录";
+"Activity in %@" = "%@活动";
+
+/* Times */
+"Resets in %ldd %ldh" = "%ld 天 %ld 小时后重置";
+"Resets in %ldh %02ldm" = "%ld 小时 %ld 分钟后重置";
+"Resets in %ldm" = "%ld 分钟后重置";
+"%ldd %ldh" = "%ld 天 %ld 小时";
+"%ldh %02ldm" = "%ld 小时 %ld 分钟";
+"%ldm" = "%ld 分钟";
+"%ldm ago" = "%ld 分钟前";
+"%ldh ago" = "%ld 小时前";
+"%ldd ago" = "%ld 天前";
+"%ld-day" = "%ld 天";
+"%ld-hour" = "%ld 小时";
+"%ld-min" = "%ld 分钟";
+
+/* Quota styles */
+"Play with the train" = "点点小火车";
+"Play with the biscuits" = "戳戳小熊饼干";
+"Look at the night sky" = "看看夜空";
+"Tap out a beat" = "敲一段节拍";
+"Play with the pixel bear" = "戳戳像素小熊";
+"Jewel Dial" = "珠宝表盘";
+"Greenhouse" = "温室仪表";
+"Lunar Port" = "月相舷窗";
+"Studio VU" = "录音棚电表";
+"Dot Matrix" = "街机点阵";
+"Butter Biscuit Bag" = "黄油纸袋";
+"Open the biscuit bag" = "打开饼干袋";
+"Bear Biscuits" = "小熊饼干盒";
+"Mountain Railway" = "山间小火车";
+"Box Kitten" = "纸箱探头猫";
+"Show this quota in the illustration" = "用插画显示这个周期的额度";
+"left" = "剩余";
+
+/* Fitting room */
+"Skin fitting room" = "外观搭配";
+"Sample quota left" = "预览剩余额度";
+"Cancel" = "取消";
+"Apply style" = "应用";
+
+/* Codex folders */
+"Choose a Codex folder (the one that contains “sessions”)." = "选择包含“sessions”子文件夹的 Codex 目录。";
+"Add" = "添加";
+
+/* Settings */
+"Accounts" = "账号";
+"Codex accounts are told apart by the account each session signs in with and named after their plan. Leave a name empty to use the plan name." = "按会话登录信息自动识别 Codex 账号，默认以套餐命名。留空即恢复默认名称。";
+"Codex folders" = "Codex 文件夹";
+"Default" = "默认";
+"Remove" = "移除";
+"Can't be opened. Add it again if it moved." = "无法打开，如目录已移动请重新添加。";
+"Add folder…" = "添加文件夹…";
+"Only needed if you run Codex with another home folder. Only its session logs are read." = "仅在使用自定义 Codex 主目录时添加，只读会话日志。";
+"The widget has room for three accounts. Claude keeps its row while it is on." = "小组件最多显示 3 个账号；开启 Claude 时会为其保留一行。";
+"Bars (default)" = "条形（默认）";
+"Follow quota display" = "跟随额度样式";
+"Menu bar icon" = "菜单栏图标";
+"Could not save collection mode. %@" = "无法保存采集方式：%@";
+
+/* Biscuit widget */
+"Refresh due" = "待更新";
+"5-hour quota left: %@, weekly quota left: %@" = "5 小时剩余 %@，每周剩余 %@";
+"Awaiting quota" = "等待额度数据";
+"5h stamp" = "5h";
+
+/* Quota and activity widgets */
+"Quota observed %@ ago" = "%@前更新";
+"%@: Scheduled reset passed, awaiting a new observation" = "%@：已过重置时间，等待新数据";
+"%@ left" = "剩余 %@";
+"%@: %@ remaining" = "%@：剩余 %@";
+"%@: No observation" = "%@：暂无数据";
+"%@ · %@ may run out by %@" = "%@ · %@ 预计在 %@ 用完";
+"1 active day this week" = "本周活跃 1 天";
+"%ld active days this week" = "本周活跃 %ld 天";
+
+/* Online features */
+"Online features off" = "联网功能已关闭";
+"Online features" = "联网功能";
+"No online features yet. Each one will be listed here, off until you turn it on." = "暂无联网功能。后续功能默认关闭，需手动开启。";
+
+/* Footer */
+"· Claude mod checks limits online" = "· Claude 插件会联网查额度";
+"Claude Code, not this app, asks Anthropic for your limits every 15 minutes using its own sign-in. Turn it off in Dashboard → Accounts → Claude." = "由 Claude Code 使用自身登录状态每 15 分钟向 Anthropic 查询额度，可在“主窗口 → 账号 → Claude”中关闭。";
+
+/* Claude accounts */
+"Account %ld" = "账号 %ld";
+
+/* Stale Claude limits */
+"Last updated %@, but Claude Code was used %@" = "额度更新于 %1$@，最近使用在 %2$@";
+"These numbers may be out of date. The nommeter-limits plugin may have stopped working, often after a Claude Code update. Update it with: claude plugin update nommeter-limits@nommeter-local" = "额度可能已过期，Claude Code 更新后插件偶尔会失效。可运行：claude plugin update nommeter-limits@nommeter-local";
+"May be out of date" = "可能已过期";
+"Claude accounts are told apart by the account and organization each session signs in with, so one email on two plans counts as two." = "按登录账号和组织区分，同一邮箱下的不同套餐会分别显示。";
+"Choose a Claude folder (the one that contains “projects”)." = "选择包含“projects”子文件夹的 Claude 目录。";
+"Claude folders" = "Claude 文件夹";
+"Add…" = "添加…";
+"Only needed if you run Claude Code with another folder (CLAUDE_CONFIG_DIR), for example for a second account. Only its transcripts are read." = "仅在使用自定义 CLAUDE_CONFIG_DIR（如第二个账号）时添加，只读会话记录。";
+"Claude Code also keeps sessions in %@." = "在 %@ 中也发现了 Claude Code 会话。";
+"Add this folder so its sessions' limits and costs can be told apart by account. Only its transcripts are read." = "添加后可按账号分别统计额度和费用，只读会话记录。";
+"The bundled price table is missing, so costs can't be worked out." = "内置价格表缺失，无法计算费用。";
+"Prices" = "价格";
+"Price table" = "价格表";
+"Missing" = "缺失";
+"Your prices" = "自定义价格";
+"No price · %@ tokens" = "暂无定价 · %@ Token";
+"Edit your prices…" = "编辑自定义价格…";
+"Prices are in US dollars per million tokens. Your prices win over the table, and a name also covers longer model names that start with it. Changes apply at the next refresh." = "单位为美元 / 百万 Token。自定义价格优先于内置表，前缀匹配带版本号的模型名，下次刷新生效。";
+"%@ tokens from %ld models have no price and aren't in the total." = "有 %2$ld 个模型的部分或全部用量无法计价，共 %1$@ Token，未计入费用。";
+"Add their prices in Settings → Prices." = "可在“设置 → 价格”中补充。";
+"No price" = "暂无定价";
+"Downloaded" = "已下载";
+"Could not read %@: it isn't valid JSON." = "无法读取 %@：JSON 格式无效。";
+"Left out the price of %@ in %@: a number is missing, negative or not finite." = "已跳过 %2$@ 中的 %1$@：价格数值缺失或无效。";
+"“models” in %@ isn't an object, so none of its prices are used." = "已跳过 %@：“models”必须是 JSON 对象。";
+"%@ may be out of date" = "%@ 可能已过期";
+"Prices updated to %@." = "价格表已更新至 %@。";
+"Prices are up to date (%@)." = "价格表已是最新（%@）。";
+"This build has no repository to check." = "当前版本未配置检查仓库。";
+"Nothing published there yet." = "尚未发布任何版本。";
+"The server answered %ld." = "服务器返回 HTTP %ld。";
+"The answer was too large and was ignored." = "返回内容过大，已忽略。";
+"Couldn't connect: %@" = "连接失败：%@";
+"The downloaded price table was rejected: %@." = "下载的价格表未通过校验：%@。";
+"The release information couldn't be read." = "无法解析版本信息。";
+"This build has no repository set, so these features have nothing to check." = "当前版本未配置仓库，暂无法检查。";
+"Checking…" = "检查中…";
+"Check now" = "立即检查";
+"Open release page" = "查看发布页";
+"Online: %@" = "已联网：%@";
+"Version %@ is available" = "发现新版本 %@";
+"Opens the release page. Nothing is downloaded automatically." = "仅打开发布页，不会自动下载。";
+"Version %@ is available." = "新版本 %@ 已发布。";
+"Up to date (%@)." = "已是最新版本（%@）。";
+"Check for updates…" = "检查更新…";
+"Open releases page…" = "打开发布页…";
+"Updates" = "更新";
+"You're up to date (v%@)." = "已是最新版本（v%@）。";
+"Nommeter is on the latest published release." = "当前已是最新正式版本。";
+"Couldn't check for updates." = "无法检查更新。";
+"Later" = "稍后";
+"Check for new versions" = "检查更新";
+"Once a day, asks GitHub for the newest release of this app. Nothing is downloaded or installed." = "每天向 GitHub 检查一次新版本，不会自动下载或安装。";
+"Update the price table" = "自动更新价格表";
+"Once a day, downloads the price table from this app's repository. It replaces the built-in table only when it is newer; turning this off goes back to the built-in table." = "每天从项目仓库获取新版价格表，仅在版本更新时替换；关闭后恢复内置价格表。";
+"update check" = "检查更新";
+"price table" = "价格表";
+", " = "、";
+"Online features on" = "联网功能已开启";
+"Requests carry no account or usage details: only the app's name and version. Like any connection, they reveal this Mac's IP address to GitHub." = "请求仅含应用名和版本号，不含账号或用量数据；与普通联网一样，GitHub 会看到你的 IP 地址。";
+"General" = "通用";
+"Codex" = "Codex";
+"Claude" = "Claude";
+"Menu panel" = "菜单面板";
+"No Codex accounts found yet." = "暂未发现 Codex 账号。";
+"No Claude accounts found yet." = "暂未发现 Claude 账号。";
+"One Claude account so far. Names can be set once a second one appears." = "目前仅发现一个 Claude 账号，出现多个后可自定义名称。";
+"Notifications" = "通知";
+"Open System Settings" = "打开系统设置";
+"Notifications are turned off for this app in System Settings." = "系统设置中已关闭本应用通知。";
+"Running low" = "额度偏低";
+"When a limit falls to the levels below." = "剩余额度降至以下阈值时提醒。";
+"Notify at" = "提醒阈值";
+"Runs out before the reset" = "预计提前用完";
+"Once per limit period, when the pace so far would use it all up before it resets." = "按当前速度会在重置前用完时，每周期提醒一次。";
+"Limit resets" = "额度重置";
+"At the reset time, even if the app isn't open then." = "额度重置时提醒，应用未打开也能收到。";
+"Only after it ran low (%ld%% left or less)" = "仅在之前降至 %ld%% 及以下时提醒";
+"Limits stop updating" = "额度停止更新";
+"When Claude Code or Antigravity is in use but its helper hasn't reported for a while, for example after an update." = "使用 Claude Code 或 Antigravity 时，若配套插件或脚本长时间未汇报（如升级后），发送提醒。";
+"Notify after" = "超时提醒";
+"%ld min" = "%ld 分钟";
+"%ld h" = "%ld 小时";
+"Limits to watch" = "关注范围";
+"Send test notification" = "发送测试通知";
+"Notifications follow Focus and Do Not Disturb. They are decided on this Mac; nothing is sent anywhere." = "遵循系统专注模式，所有判断均在本地完成。";
+"5-hour limit" = "5 小时额度";
+"Weekly limit" = "每周额度";
+"%ld%% left. %@." = "剩余 %ld%%，%@。";
+"At this pace it runs out in about %@, before it resets in %@." = "按当前速度约 %@ 后用完，早于 %@ 后的重置。";
+"Reset: the full limit is available again." = "额度已重置，恢复满额。";
+"%@ limits may be out of date" = "%@ 额度可能已过期";
+"Claude Code was used %@, but the Claude mod hasn't reported since %@. It may need updating; see the panel." = "Claude Code 在 %@ 使用过，但插件自 %@ 起未上报，可能需要更新。";
+"Nommeter notifications are on" = "Nommeter 通知已开启";
+"Codex and Claude Code limits and usage, offline." = "本地查看 Codex 与 Claude Code 额度及用量。";
+"This is how limit notifications will look." = "额度提醒将以此样式显示。";
+"Press keys…" = "请按下快捷键…";
+"Record shortcut" = "录制快捷键";
+"Remove the shortcut" = "清除快捷键";
+"Open the panel" = "打开菜单面板";
+"That shortcut is taken by another app. Try another." = "快捷键已被其他应用占用，请换一个。";
+"Works from any app. Press Esc to cancel recording." = "全局生效，按 Esc 取消录制。";
+"Forgets saved usage and limit history. Usage in logs still on this Mac is read again; usage from logs that are gone is lost." = "清空已保存的用量与额度历史。磁盘上仍在的日志会重新扫描，已删除的日志无法恢复。";
+"Clear History" = "清空历史";
+"Clear History…" = "清空历史…";
+"Clear history" = "清空历史";
+"Clear the saved history?" = "确定清空已保存的历史？";
+"History cleared. Reading the logs again." = "历史已清空，正在重新扫描日志…";
+"Version" = "版本";
+"License" = "许可证";
+"Project" = "项目主页";
+"Privacy" = "隐私说明";
+"About" = "关于";
+"It reads only token counts, model names, times and limit percentages from Codex and Claude Code logs, never your conversations or code." = "仅从本地日志读取 Token 数、模型、时间和额度，不读取对话或代码。";
+"History stays in the app container. Widget data, plugin settings, refresh requests and files you export are saved separately on this Mac." = "历史记录保存在应用容器中。小组件数据、插件设置、刷新请求和你导出的文件另存于这台 Mac 上。";
+"This build can go online only for the features you turn on in Settings → Online features; they send no usage data." = "仅在开启“设置 → 联网功能”中的选项时联网，不发送用量数据。";
+"This build has no network access: macOS's sandbox blocks every connection." = "当前为离线版，macOS 沙盒已拦截所有网络连接。";
+"Date & time" = "日期与时间";
+"Weeks start on" = "每周起始日";
+"Mac setting (%@)" = "跟随系统（%@）";
+"Time zone" = "时区";
+"Days, weeks and months in charts, reports and widgets are counted in this time zone." = "图表、报告和小组件均按此时区划分日期。";
+"Updates and shortcut" = "刷新与快捷键";
+"Re-read logs every" = "刷新间隔";
+"1 minute" = "1 分钟";
+"%ld minutes" = "%ld 分钟";
+"Show %@" = "显示 %@";
+"Data" = "数据";
+"Open in Finder" = "在访达中显示";
+"Data folder" = "数据目录";
+"The saved history, your prices and settings files. Nothing here leaves this Mac." = "存放历史记录、自定义价格与设置，仅保存在本地。";
+"Export…" = "导出…";
+"Saved %ld rows." = "已导出 %ld 行。";
+"Export usage" = "导出 CSV";
+"A CSV file with tokens and estimated cost per day, account and model." = "按日期、账号与模型导出 Token 及估算费用。";
+"Diagnostics" = "诊断信息";
+"Copy diagnostics" = "复制诊断信息";
+"Copied" = "已复制";
+"Versions, counts and settings for a bug report. No names, IDs, file paths or conversation content." = "包含版本号、计数与设置以便排查问题，不含名称、ID、路径或对话内容。";
+"Feedback" = "反馈";
+"Report an issue…" = "反馈问题…";
+"Open GitHub Issues in your browser." = "在浏览器中打开 GitHub Issues。";
+"%@ (%@), %@ build" = "%@（%@），%@版";
+"offline" = "离线";
+"All accounts are hidden. Show them in Dashboard → Accounts." = "所有账号均已隐藏，可在“主窗口 → 账号”中重新开启。";
+
+"Continue…" = "继续…";
+"CLEAR" = "清空";
+"Only records still in local logs can be read again. Save a backup first to keep the rest." = "只能重新读取本地日志中仍有的记录。如需保留其余记录，请先备份。";
+"Export usage first…" = "先导出 CSV…";
+"I understand this can't be undone." = "我了解此操作无法撤销。";
+"Type %@ to confirm:" = "输入“%@”以确认：";
+
+"Biscuit Shop Journal" = "饼干铺手账";
+
+"Yesterday" = "昨天";
+
+"Total" = "合计";
+
+"Usage receipt" = "用量小票";
+
+/* Added folders that are refused or not read */
+"This folder holds much more than logs. Pick the Codex or Claude folder inside it." = "所选目录范围过大，请选择其中的 Codex 或 Claude 文件夹。";
+"No Codex session logs were found in this folder. Pick the one that contains “sessions”." = "未找到 Codex 日志，请选择包含“sessions”的文件夹。";
+"No Claude Code transcripts were found in this folder. Pick the one that contains “projects”." = "未找到 Claude Code 日志，请选择包含“projects”的文件夹。";
+"Not read: it holds no logs, or much more than logs. Remove it and pick the folder with the logs." = "未读取：不含日志或目录范围过大。请移除后直接选择日志文件夹。";
+
+/* Keeping history */
+"400 days" = "400 天";
+"2 years" = "2 年";
+"5 years" = "5 年";
+"Forever" = "永久";
+"Keep history" = "历史保留";
+"Replies from the last 400 days are kept one by one. Older ones whose logs are gone are kept as daily totals per account and model, with the same costs." = "近 400 天保留逐条回复；更早且原始日志已删除的记录，按天、账号和模型合并为每日汇总。";
+"Remove %ld older responses?" = "删除 %ld 条较早的回复记录？";
+"Those whose logs are gone can't be brought back." = "原始日志已删除的部分无法恢复。";
+"This day is kept as daily totals, so the time of day isn't known." = "当天已合并为每日汇总，无分时段明细。";
+
+"Focus oven" = "小熊烤箱";
+
+"View oven" = "查看烤箱";
+
+"View bake receipt" = "查看小票";
+
+
+"Baking a focus biscuit" = "小熊饼干烘烤中";
+
+"Cancel bake" = "停止烘烤";
+
+"Fresh from the oven" = "小熊饼干出炉了";
+
+
+"Replies" = "回复数";
+
+"API equivalent" = "API 等价费用";
+
+"Cost excludes models without a price." = "费用不含无法计价的用量。";
+
+
+"Ready to bake" = "准备开烤";
+"Hide oven" = "隐藏烤箱（继续计时）";
+"Bake for %ld min" = "开烤 %ld 分钟";
+"Bake a bear biscuit while you focus." = "专注时，烤一块小熊饼干。";
+"Oven chime" = "出炉提示音";
+"Preview chime" = "试听提示音";
+"Notify when ready" = "出炉时通知我";
+"Oven settings" = "烤箱设置";
+"You focused for %ld min. View your receipt." = "已完成 %ld 分钟专注，点此查看出炉小票。";
+"Classic" = "经典";
+"Biscuit Shop" = "饼干铺";
+"Live preview" = "实时预览";
+"All options" = "全部选项";
+"Recommended meters" = "推荐表盘";
+"Top pick" = "首选";
+"Back to recommendations" = "返回推荐";
+"View all options" = "查看全部选项";
+"Pomodoro" = "番茄钟";
+"Start %ld min" = "开始 %ld 分钟";
+"Show timer" = "查看计时";
+"View summary" = "查看小结";
+"Hide timer" = "隐藏番茄钟（继续计时）";
+"Cancel focus" = "结束专注";
+"Focus complete" = "专注完成";
+"Timer chime" = "结束提示音";
+"Timer settings" = "番茄钟设置";
+"Complete" = "已完成";
+"You focused for %ld min. View your summary." = "已完成 %ld 分钟专注，点击查看小结。";
+"See your remaining focus time and finish time." = "显示剩余专注时长与预计结束时间。";
+"Click the illustration · %@" = "点击图案 · %@";
+"Biscuit Shop Combo" = "饼干铺组合";
+"Oven and biscuit tin. The large widget adds activity and token totals." = "中号显示烤箱与饼干盒，大号增加活动日历和 Token 统计。";
+
+/* Bakery report */
+"Report style" = "报告样式";
+"The Weekly Bakery" = "每周营业单";
+"The Monthly Bakery" = "月度营业单";
+"The Yearly Bakery" = "年度营业单";
+"Top recipes" = "招牌配方";
+"Daily batches" = "每日出炉";
+"Compared with the previous period · %@" = "比上期 %@";
+"Thanks for baking!" = "感谢光临！";
+
+/* Advanced stats page */
+"At a glance" = "概览";
+"Through yesterday · %@ – %@" = "截至昨天 · %@ – %@";
+"Cost per active day" = "活跃日均费用";
+"%ld of %ld days" = "%ld / %ld 天";
+"Longest streak" = "最长连续使用";
+"%ld days" = "%ld 天";
+"Current streak: %ld days" = "当前连续 %ld 天";
+"Streaks count all recorded history, not only this range." = "按全部历史记录统计，不受当前范围限制。";
+"%@ responses · %@ tokens" = "%@ 条回复 · %@ Token";
+"%@ tokens from models with no price are counted as $0." = "有 %@ Token 无法计价，未计入费用。";
+"Daily cost" = "每日费用";
+"7-day average" = "7 日均值";
+"Weekly totals" = "按周汇总";
+"Uncached" = "未缓存";
+"Write 5m" = "写 5 分钟";
+"Write 1h" = "写 1 小时";
+"Weekly totals · faded weeks are partial" = "按周汇总 · 浅色为非完整周";
+"Codex %@ · Claude %@ of cost" = "费用占比：Codex %@ · Claude %@";
+"vs previous %ld days: %@ (%@)" = "较前 %ld 天：%@（%@）";
+"Active hours" = "活跃时段";
+"Active share" = "活跃占比";
+"Responses per hour" = "每小时回复";
+"%@ %@ · active in %ld of %ld weeks" = "%1$@ %2$@ · %4$ld 周中活跃 %3$ld 周";
+"%@ %@ · %@ responses per hour" = "%@ %@ · 平均 %@ 条/小时";
+"Busiest time: %@ %@" = "最忙时段：%@ %@";
+"Most active weekday: %@" = "最活跃星期：%@";
+"Local time, from single responses. Records older than 400 days are kept as daily totals and are not shown here." = "按本地时间统计逐条回复。超过 400 天的每日汇总记录不在此显示。";
+"No single-response records in this period." = "该时段暂无逐条回复记录。";
+"Models" = "模型";
+"Share of responses" = "回复占比";
+"Other" = "其他";
+"Dated versions are grouped with their model. Shares count responses, so unpriced models are included." = "带日期的版本归入基础模型；按回复数统计，包含暂无定价的模型。";
+"%@ tokens" = "%@ Token";
+"Cache" = "缓存";
+"Saved by cache reads" = "缓存读取节省";
+"Extra cost of cache writes" = "缓存写入成本";
+"Net savings" = "净节省";
+"Compared with paying the uncached input price for the same tokens. Unpriced models are left out." = "对比同量 Token 全额按未缓存输入计费，不含暂无定价的模型。";
+"5-hour quota burn" = "5 小时额度消耗";
+"Typical burn" = "典型速度";
+"%@ per hour" = "%@ / 小时";
+"Cycles that reached the limit" = "用满额度的周期";
+"%ld of %ld" = "%ld / %ld";
+"Median time to the limit" = "用满额度的中位时间";
+"From %ld cycles with at least 3 readings over 30 minutes or more. Quota history is kept for 90 days; Claude is read once per refresh." = "基于 %ld 个周期（跨度满 30 分钟且至少 3 次记录）。额度历史保留 90 天。";
+"Not enough quota readings in this period." = "该时段额度记录不足。";
+"Cycle detail" = "周期详情";
+"%ldh" = "%ld 小时";
+"Cost details" = "费用明细";
+"Increase" = "增加";
+"Decrease" = "减少";
+"All compares the last 30 days with the 30 before." = "“全部”对比近 30 天与前 30 天。";
+"Too few responses to compare." = "回复过少，无法对比。";
+"The trend needs at least 14 days in the range." = "计算趋势至少需要 14 天数据。";
+
+
+/* Settings regroup */
+"Focus" = "专注";
+"Style" = "风格";
+"More looks…" = "更多搭配…";
+"Current look" = "当前外观";
+"Accounts shown" = "显示账号";
+"Widget" = "小组件";
+"Show %@ in the menu panel" = "在菜单面板显示 %@";
+"Show %@ in the widget" = "在小组件显示 %@";
+"Notify when the timer ends" = "结束时通知";
+"Cost trend" = "费用趋势";
+"Floating timer" = "悬浮番茄钟";
+"Floating oven" = "悬浮烤箱";
+"See replies, tokens and estimated cost when a session ends." = "专注结束后显示本次回复数、Token 与估算费用。";
+"Your receipt shows replies, tokens and estimated cost for each bake." = "出炉小票会列出本次的回复数、Token 与估算费用。";
+"Default duration (minutes)" = "默认时长（分钟）";
+"End of session" = "结束提醒";
+"Today’s activity appears here tomorrow. Try a wider range or another account." = "今天的用量将于明天计入，可切换时间范围或账号查看。";
+"Choose another date or check your Codex and Claude folders in Accounts." = "请换个日期，或在“账号”中检查数据文件夹。";
+"Choose another period or check your data folders in Accounts." = "请换个周期，或在“账号”中检查数据文件夹。";
+"Fit entire report" = "完整显示";
+"Fit width" = "适应宽度";
+"Top models · Tokens" = "常用模型 · Token";
+"Monthly tokens" = "每月 Token";
+"%@ · Records %@ – %@" = "%@ · %@ – %@";
+"Updated on %@" = "更新于 %@";
+"Outlined days are outside the recorded range." = "空心格不在已记录范围内。";
+"View reports" = "报告";
+"Tablecloth" = "桌布";
+"Plain" = "素色";
+"Gingham" = "红白格";
+"Sage plaid" = "鼠尾草格";
+"Blue stripe" = "蓝条纹";
+"Account details" = "账号详情";
+"Save backup…" = "保存备份…";
+"Backup saved to %@" = "备份已保存至 %@";
+"Backup & restore" = "备份与恢复";
+"Save usage and quota history separately from the app. The file is unencrypted and may include local paths. It excludes chats and sign-in credentials." = "将用量与额度历史导出为独立文件。文件未加密且可能包含本地路径，不含对话与登录凭据。";
+"Restore backup…" = "恢复备份…";
+"Restore history" = "恢复历史";
+"Backup created" = "备份时间";
+"Date range" = "记录范围";
+"Missing responses" = "待补回回复";
+"Missing quota samples" = "待补回额度记录";
+"%ld older records fall outside your history retention period or the 90-day quota window." = "%ld 条较早记录超出保留期限，导入时将跳过。";
+"Only missing records will be added. Existing history and settings are kept." = "仅合并缺失记录，保留现有历史与设置。";
+"Restore" = "恢复";
+"Added %ld responses and %ld quota samples." = "已补回 %ld 条回复和 %ld 条额度记录。";
+"This backup is damaged or uses an unsupported format." = "备份文件已损坏或格式不支持。";
+"The history backup exceeds the 512 MB limit." = "备份文件超过 512 MB 上限。";
+"Account ordering differs on this Mac. Nothing was imported." = "账号顺序与当前设备不一致，已取消导入。";
+"Some daily totals overlap existing replies. Import stopped to avoid double counting." = "部分每日汇总与现有回复重叠，已中止导入以避免重复计数。";
+"Only quota history was added. Check disk space and retry the restore." = "仅恢复了额度历史，请检查磁盘空间后重试。";
+"There is no saved history to back up yet." = "暂无可备份的历史记录。";
+"Backups you saved separately, settings, account names and prices will be kept." = "已导出的备份、设置、账号名称和自定义价格均会保留。";
+"%ld responses have no remaining logs. Save a backup first to recover them later." = "其中 %ld 条回复的原始日志已删除，如需保留请先备份。";
+"Background color" = "背景色";
+"History backup" = "历史备份";
+"Oat" = "燕麦";
+"Mint" = "薄荷";
+"Mist blue" = "雾蓝";
+"Lilac" = "丁香";
+
+"View usage" = "用量";
+
+"More actions" = "更多操作";
+
+"Nommeter · Usage" = "Nommeter · 用量";
+
+"Nommeter · Settings" = "Nommeter · 设置";
+
+"Usage details" = "用量详情";
+
+"Settings…" = "设置…";
+
+"Stamp the receipt" = "给小票盖章";
+
+
+"Hide costs" = "隐藏费用";
+
+"Show token counts instead of API-equivalent costs in the panel, charts, reports and receipts. Prices stay in Settings → Prices." = "在面板、图表、报告和小票中显示 Token 数而非估算费用。价格表仍保留在“设置 → 价格”。";
+
+"Token trend" = "Token 趋势";
+
+"See replies and tokens when a session ends." = "专注结束后显示回复数与 Token。";
+
+"Your receipt shows replies and tokens for each bake." = "出炉小票会列出本次的回复数与 Token。";
+
+"Hourly tokens" = "每小时 Token";
+
+"Tokens per active day" = "活跃日均 Token";
+
+"Codex %@ · Claude %@ of tokens" = "Token 占比：Codex %@ · Claude %@";
+
+"Dated versions are grouped with their model." = "带日期的版本归入基础模型。";
+
+"Read from cache" = "缓存读取";
+
+"Written to cache" = "缓存写入";
+
+"Token details" = "Token 明细";
+
+"Token change waterfall" = "Token 变化拆解";
+
+"Response token concentration" = "Token 集中度";
+
+"Change in daily tokens" = "每日 Token 趋势";
+
+"Token distribution by weekday" = "按星期 Token 分布";
+
+"No model's token use changed." = "各模型 Token 用量无变化。";
+
+"No tokens in this period." = "本期暂无 Token 用量。";
+
+"The top %@ of %@ responses account for %@ of tokens." = "共 %2$@ 条回复，最多的 %1$@ 条占总 Token 的 %3$@。";
+
+"Response share" = "回复占比";
+
+"Token share" = "Token 占比";
+
+"Responses, most tokens first" = "回复占比（Token 从高到低）";
+
+"Cumulative tokens" = "累计 Token";
+
+"Token change vs previous weekly period · %@" = "较上周 %@";
+
+"Token change vs previous monthly period · %@" = "较上月 %@";
+
+"Token change vs previous yearly period · %@" = "较上年 %@";
+
+/* Menu panel layout */
+"Minimal" = "极简";
+"Everyday" = "日常";
+"Full" = "完整";
+"Codex limits" = "Codex 额度";
+"Usage summary" = "用量摘要";
+"Usage trend" = "用量趋势";
+"This week’s report" = "本周报告";
+"Customize panel" = "自定义面板";
+"Customize panel…" = "自定义面板…";
+"Drag to reorder. Turn off a module to hide it." = "拖动排序，关闭开关即可隐藏。";
+"Choose at least one module." = "请至少保留一个模块。";
+"Account switches also update Dashboard → Accounts. Widgets stay unchanged." = "账号开关与“主窗口 → 账号”同步，不影响小组件。";
+"Restore defaults" = "恢复默认";
+"Apply layout" = "应用布局";
+"Move up" = "上移";
+"Move down" = "下移";
+"Modules and order" = "显示模块与顺序";
+
+/* Dashboard */
+"Dashboard" = "主窗口";
+"Nommeter · Dashboard" = "Nommeter";
+"Overview" = "总览";
+"Statistics" = "统计";
+"This week" = "本周";
+"That week" = "当周";
+"%ld active days out of 30" = "近 30 天活跃 %ld 天";
+"Weekly report" = "本周报告";
+"View this week for all accounts" = "查看本周全账号报告";
+"%@ replies" = "%@ 条回复";
+"Previous day" = "前一天";
+"Next day" = "后一天";
+"Daily estimated cost" = "每日费用";
+"No limits reported for this selection." = "当前选择暂无额度数据";
+"Weekly report (all)" = "全账号周报";
+"30 days · Click a day" = "近 30 天 · 点击看当天";
+"Show this day’s usage" = "查看当天用量";
+"Back" = "返回";
+"Check Claude limits" = "检查 Claude 额度";
+"Quota history" = "额度历史";
+"View daily usage" = "查看当天用量";
+"View account usage" = "查看账号用量";
+"Style & layout" = "外观与布局";
+
+"Always show in Dock" = "始终在程序坞中显示";
+
+"Otherwise the Dock icon appears only while this window is open. Click it to open the dashboard." = "关闭时仅在主窗口打开时显示程序坞图标。";
+
+"Step %ld of %ld" = "第 %ld / %ld 步";
+
+"Language and time" = "语言与时间";
+
+"Codex logs found" = "已检测到 Codex 日志";
+
+"Claude Code logs found" = "已检测到 Claude Code 日志";
+
+"Claude limits received" = "已接入 Claude 额度";
+
+"No Codex logs yet" = "暂未检测到 Codex 日志";
+
+"No Claude Code logs yet" = "暂未检测到 Claude Code 日志";
+
+"No Claude limits yet" = "暂未收到 Claude 额度";
+
+"The mod is already working. Nothing to install." = "插件已正常工作，无需重复安装。";
+
+"The mod runs inside Claude Code. It saves the limit numbers Claude Code reports and reads only your plan type from ~/.claude.json, never conversations. It makes no network request by default; the optional periodic lookup in Accounts → Claude has Claude Code ask Anthropic every 15 minutes." = "插件在 Claude Code 内运行，仅保存额度数值并从 ~/.claude.json 读取套餐类型，不读取对话内容。默认不联网；如需每 15 分钟查询一次，可在“账号 → Claude”中开启。";
+
+"Install the mod in a terminal, then restart Claude Code:" = "在终端安装插件，重启 Claude Code 并随便发一条消息即可收到额度：";
+
+"If you use Claude Code later, install the mod in a terminal, then restart Claude Code:" = "如后续使用 Claude Code，可在终端安装插件、重启并随便发一条消息：";
+
+"Copy" = "复制";
+
+
+"Pick a style" = "选择风格";
+
+"Warm and playful, with interactive meters and the focus oven." = "暖色饼干铺风格，配互动表盘与小熊烤箱。";
+
+"Plain macOS look with bars and a Pomodoro timer." = "原生 macOS 极简风格，配额度条与番茄钟。";
+
+"You're set" = "设置完成";
+
+"Skip guide" = "跳过";
+
+"Continue" = "继续";
+
+"Start using Nommeter" = "开始使用 Nommeter";
+
+
+
+"Here is where to find things." = "常用入口都在这里：";
+
+"This window" = "主窗口";
+
+"Widgets" = "小组件";
+
+"This guide" = "新手引导";
+
+"Click the Nommeter icon at the top of the screen for limits and today's usage." = "点击顶部菜单栏中的 Nommeter 图标，随时查看额度与今日用量。";
+
+"Overview, statistics and reports, plus style, accounts and settings in the sidebar. While it's open, Nommeter is in the Dock." = "总览、统计、报告、外观、账号与设置均在侧边栏。";
+
+"Right-click the desktop, choose Edit Widgets and search for Nommeter." = "桌面右键选择“编辑小组件”，搜索 Nommeter。";
+
+"Run it again any time from Settings." = "随时可在“设置”中重新打开。";
+
+"First, which language do you read and which clock do you live by? Then the ledger adds up right." = "先确认语言和时区，这样每天的统计才能准确对齐。";
+
+"Claude's limits need a little helper to bring them over." = "Claude Code 需要一个小插件来同步额度。";
+
+"How should the shop look? You decide." = "选一种喜欢的面板风格，之后随时可以切换。";
+
+"I'm Nom, keeper of this little biscuit shop. Let's get it open together — it only takes a minute." = "你好，我是店长 Nom。花一分钟完成初始设置，就可以开张了。";
+
+"We're open!" = "准备就绪";
+
+"Fresh numbers are on the counter. Here is where to find things." = "设置已完成，常用入口都在这里：";
+
+"Let's open up" = "开始设置";
+
+"Run tutorial" = "打开引导";
+
+"Tutorial" = "新手引导";
+
+
+
+"Account names" = "账号名称";
+
+"Optional. Leave a name empty to use the plan name." = "选填，留空则显示默认套餐名。";
+
+"Night and other skins, plus the panel layout, are in Style & layout in the sidebar." = "更多配色与面板布局可在侧边栏“外观与布局”中调整。";
+
+"Meter" = "表盘";
+
+"Want a little bell when the biscuit tin is running low?" = "可以顺手设好额度提醒和启动方式，额度快用完时会提前通知你。";
+
+"Alerts and startup" = "提醒与启动";
+
+"Everything here can be changed later in Settings." = "以下选项随时可在“设置”中修改。";
+
+
+"When the pace so far would use a limit up before it resets." = "按当前速度会在重置前用完时提醒。";
+
+"Once it ran low, tell me when it's full again." = "仅在之前偏低时提醒重置。";
+
+
+"This is how the menu bar panel looks. Changes show right away." = "菜单面板实时预览，修改即刻生效。";
+
+"Tell me when a limit is full again." = "每次额度重置时提醒。";
+
+"Pick the levels in Settings → Notifications." = "在“设置 → 通知”中选择提醒阈值。";
+
+"At %@ left." = "剩余 %@ 时提醒。";
+
+"After the next Claude Code reply, \"No Claude limits yet\" turns green automatically. Plans without usage limits, such as API keys, never report any. You can also skip this and install later." = "安装后，Claude Code 下次回复时状态会自动变为绿色（API Key 等无额度套餐不会显示）。也可先跳过，稍后再配置。";
+
+"Walk through language, accounts, style, alerts and startup again." = "重新配置语言、账号、风格、提醒与启动选项。";
+
+"Every app uses that shortcut. Add ⌃ or ⌥, or pick another key." = "该快捷键为系统通用快捷键，请加上 ⌃ 或 ⌥，或改用其他按键。";
+
+/* WorkBuddy usage */
+"Cache write" = "缓存写入";
+"Log folder" = "日志目录";
+"Choose another date or check your log folders in Accounts." = "请换个日期，或在“账号”中检查日志目录。";
+"WorkBuddy usage is read from local session logs." = "从本地 WorkBuddy 会话日志读取用量。";
+"No WorkBuddy usage found yet." = "暂未找到 WorkBuddy 用量。";
+"Refresh usage" = "刷新";
+"Track AI usage and plan limits on your Mac." = "在本机查看 AI 用量和套餐额度。";
+"Reads only usage fields from local logs. Never parses conversations or code." = "仅从本地日志读取用量字段，不解析对话或代码。";
+"View WorkBuddy usage" = "WorkBuddy 用量";
+"Excludes %@ tokens without a known price." = "不含 %@ 暂无定价的 Token。";
+
+/* Antigravity usage */
+"Antigravity usage is read from local session transcripts. Plan limits come from the optional agy CLI companion helper and may change if the CLI changes." = "从本地会话日志读取用量。套餐额度来自可选的 agy CLI 配套脚本，可能随 CLI 变动而受影响。";
+"Limits file" = "额度文件";
+"Show limits in menu panel" = "在菜单面板显示额度";
+"Last limits update" = "上次更新";
+"Limits may be out of date. Re-run ./antigravity-companion/install.sh or check that agy is signed in." = "额度可能已过期。请重新运行 ./antigravity-companion/install.sh，或检查 agy 登录状态。";
+"The background helper hasn't answered the latest refresh request. Check Login Items & Extensions, re-run ./antigravity-companion/install.sh, or check that agy is signed in." = "后台配套脚本未响应最近的刷新请求。请检查系统“登录项与扩展”、重新运行 ./antigravity-companion/install.sh，或确认 agy 已登录。";
+"No Antigravity limits file found yet. Install agy and run ./antigravity-companion/install.sh to record limits offline." = "未找到额度文件。安装 agy 并运行 ./antigravity-companion/install.sh 即可在本地记录额度。";
+"Antigravity limits may be out of date" = "Antigravity 额度可能已过期";
+"Check Antigravity limits" = "检查 Antigravity 额度";
+"No Antigravity usage found yet." = "暂未找到 Antigravity 用量。";
+"View Antigravity usage" = "Antigravity 用量";
+
+/* OpenCode usage */
+"OpenCode usage is read from its local session database. Plan limits aren't included because OpenCode doesn't record them there." = "从本地 OpenCode 数据库读取用量。该数据库不记录套餐额度，因此此处不显示剩余额度。";
+"Database" = "数据库";
+"No OpenCode usage found yet." = "暂未找到 OpenCode 用量。";
+"View OpenCode usage" = "OpenCode 用量";
+
+/* Copilot CLI usage */
+"Copilot CLI usage is read from local session logs. Monthly premium request limits aren't logged locally." = "从本地 Copilot CLI 会话日志读取用量。月度高级请求额度不写入本地日志，因此不显示剩余额度。";
+"No Copilot CLI usage found yet." = "暂未找到 Copilot CLI 用量。";
+"View Copilot CLI usage" = "Copilot CLI 用量";
+
+/* Qwen Code and Kimi CLI usage */
+"Qwen Code usage is read from local session logs. Plan limits aren't logged locally." = "Qwen Code 用量包含对话回复和后台自动提取记忆的请求。本地日志不含套餐额度。";
+"No Qwen Code usage found yet." = "暂未找到 Qwen Code 用量。";
+"View Qwen Code usage" = "Qwen Code 用量";
+"Kimi CLI usage is read from local session logs. Plan limits aren't logged locally." = "从本地 Kimi CLI 会话日志读取用量。套餐额度不写入本地日志，因此不显示剩余额度。";
+"No Kimi CLI usage found yet." = "暂未找到 Kimi CLI 用量。";
+"View Kimi CLI usage" = "Kimi CLI 用量";
+"DeepSeek Harness reads usage from local sessions. Plan limits aren't logged locally." = "从 DeepSeek Harness 本地会话读取用量。本地日志不含套餐额度。";
+"Gemini CLI reads usage from local sessions. Plan limits aren't logged locally." = "从 Gemini CLI 本地会话读取用量。本地日志不含套餐额度。";
+"View DeepSeek Harness usage" = "DeepSeek Harness 用量";
+"View Gemini CLI usage" = "Gemini CLI 用量";
+"Start a DeepSeek Harness session, then refresh here." = "在 DeepSeek Harness 中完成一次对话，然后在这里刷新。";
+"Start a Gemini CLI session, then refresh here." = "在 Gemini CLI 中完成一次对话，然后在这里刷新。";
+
+/* Accounts page: source list and per-source settings */
+"Other sources" = "其他来源";
+"Off" = "关";
+"Count usage and cost" = "计入用量和费用";
+"Off: left out of totals, charts and reports after the next refresh. Saved history is kept." = "关闭后，下次刷新起从合计、图表和报表中排除。已保存的历史会保留。";
+"Show in menu panel" = "在菜单面板中显示";
+"Limits only. Switching a single account is done in its row below." = "仅限额度。单个账号的开关在下方各账号行。";
+"Names can be set once Claude Code has reported its limits." = "Claude Code 报告额度后即可命名。";
+"Limits" = "额度";
+"Plan" = "套餐";
+"Files" = "文件";
+"View %@ usage" = "查看 %@ 用量";
+"No %@ usage found yet." = "尚未发现 %@ 的用量。";
+"Remove from list" = "从列表移除";
+"It stays available under Other sources." = "它仍可在“其他来源”中找到。";
+"Add to list" = "加入列表";
+"These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Add one to the list to see its folder and details." = "这些来源只提供用量。开关决定是否计入合计、图表和报表，已保存的历史会保留。加入列表后可查看它的文件夹和详情。";
+"Last used %@" = "最近使用 %@";
+"Not counted" = "未计入";
+"No usage found yet" = "尚未发现用量";
+"To mute one account, use its row in Accounts." = "要静音某个账号，请在“账号”中它所在的那一行设置。";
+"Collapse all" = "全部收起";
+
+/* Accounts: status, extra folders, source history */
+"%@ had no saved history." = "%@ 没有已保存的历史。";
+"This will remove %ld saved responses and %ld quota samples." = "将移除 %ld 条已保存回复和 %ld 条额度记录。";
+"A safety copy is saved first and kept for %ld days. Restore it in Settings → Data." = "会先保存一份安全副本，保留 %ld 天，可在“设置 → 数据”中恢复。";
+"Ask for new limits every" = "每隔多久请求新额度";
+"Check Antigravity limits every %ld minutes?" = "每 %ld 分钟检查一次 Antigravity 额度？";
+"Checked when you open the menu or the main window and the numbers are older than this." = "打开菜单或主窗口、且数字比这更旧时才会请求。";
+"Choose the folder that holds %@’s data." = "请选择存放 %@ 数据的文件夹。";
+"Claude Code is in use but the mod has not reported for a while, for example after a Claude Code update." = "Claude Code 在使用，但插件已有一阵没有汇报，例如 Claude Code 更新之后。";
+"Claude Code usage is found, but no limits have been reported yet. Start a Claude Code session with the mod installed (see the tutorial)." = "已发现 Claude Code 用量，但还没有收到额度。装好插件后开一次 Claude Code 会话（见新手引导）。";
+"Claude mod" = "Claude 插件";
+"Clear one source" = "清除单个来源";
+"Clear the saved history of %@?" = "清除 %@ 已保存的历史？";
+"Cleared %@ · kept until %@" = "清除于 %@ · 保留到 %@";
+"Cleared %ld responses and %ld quota samples for %@. A safety copy is kept for %ld days." = "已清除 %3$@ 的 %1$ld 条回复和 %2$ld 条额度记录，安全副本保留 %4$ld 天。";
+"Clear…" = "清除…";
+"Details" = "详情";
+"Extra folders" = "额外文件夹";
+"Forgets the saved history of just that source. A safety copy is kept for 30 days and can be restored below." = "只清除该来源已保存的历史。会保留 30 天的安全副本，可在下方恢复。";
+"I understand the history of this source will be removed from the totals." = "我知道这个来源的历史会从合计中移除。";
+"Last report" = "上次汇报";
+"Last usage" = "最近用量";
+"No %@ logs were found in this folder." = "这个文件夹里没有找到 %@ 的日志。";
+"No limits reported yet." = "还没有收到额度。";
+"Nothing to read yet. If you use this tool with its data in another folder, add that folder below." = "暂时没有可读的内容。如果这个工具的数据在别的文件夹，请在下方添加。";
+"Only missing records are added. Existing history is kept." = "只会补上缺少的记录，已有历史保持不变。";
+"Only this source is cleared. A safety copy is saved first. Only wanting it out of the totals? Turn off “Count usage and cost” in Accounts instead; nothing is deleted." = "只清除这个来源，会先保存安全副本。只是不想把它算进合计？请在“账号”里关闭“计入用量和费用”，这样不会删除任何数据。";
+"Refresh limits now" = "立即刷新额度";
+"Refresh" = "刷新";
+"Responses counted" = "已计入的回复";
+"Restore %@’s history?" = "恢复 %@ 的历史？";
+"Restore…" = "恢复…";
+"Source" = "来源";
+"Status" = "状态";
+"The mod runs inside Claude Code and saves only the limit numbers and your plan type." = "插件在 Claude Code 内运行，只保存额度数字和套餐类型。";
+"These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Open one with the arrow for its folder, status and settings, or add it to the list." = "这些来源只提供用量。开关决定是否计入合计、图表和报表，已保存的历史会保留。点箭头可查看文件夹、状态和设置，也可以加入列表。";
+"Those still in logs on this Mac are read again. Those whose logs are gone are only kept in the safety copy." = "日志还在这台 Mac 上的会重新读取；日志已经不在的，只保存在安全副本里。";
+"Use %ld minutes" = "使用 %ld 分钟";
+"Found" = "已找到";
+"Not found" = "未找到";
+"It then gets its own entry in the list on the left." = "加入后，它会在左边列表里有自己的一项。";
+"Pick the folder holding opencode.db (or a folder that has an opencode folder inside, like XDG_DATA_HOME). Files named opencode*.db are read." = "请选择存放 opencode.db 的文件夹（或里面有 opencode 文件夹的上一级，例如 XDG_DATA_HOME）。文件名以 opencode 开头的 .db 会被读取。";
+"Pick the folder that contains session-state, the one COPILOT_HOME points to." = "请选择包含 session-state 的文件夹，也就是 COPILOT_HOME 指向的位置。";
+"Pick the folder that contains sessions, the one KIMI_SHARE_DIR or KIMI_CODE_HOME points to." = "请选择包含 sessions 的文件夹，也就是 KIMI_SHARE_DIR 或 KIMI_CODE_HOME 指向的位置。";
+"Pick the folder that contains brain, or the folders named antigravity… that hold it." = "请选择包含 brain 的文件夹，或存放它的 antigravity… 文件夹。";
+"Only needed if you moved the tool's data. Apps opened from the Dock don't see your shell's environment variables, so the folder has to be added here. Only its logs are read." = "只有搬动过这个工具的数据时才需要。从 Dock 打开的 App 看不到你终端里的环境变量，所以要在这里添加文件夹。只会读取其中的日志。";
+"Asked the helper for new limits." = "已请配套脚本获取新额度。";
+"Already requested a moment ago — wait a few seconds, or check that the background helper is running." = "刚刚已请求刷新，请稍等几秒；若仍未更新，请检查配套脚本是否在后台运行。";
+"The helper is not installed yet. Run ./antigravity-companion/install.sh in a terminal." = "尚未安装配套脚本，请先在终端运行 ./antigravity-companion/install.sh。";
+"Could not send the refresh request. Re-run ./antigravity-companion/install.sh to repair the helper." = "无法发送刷新请求，请重新运行 ./antigravity-companion/install.sh 修复配套脚本。";
+"Each check makes the helper run agy usage, which asks Google's servers for your limits. Very frequent checks can hit rate limits or look unusual on your account. Nommeter itself still makes no network connection." = "每次检查都会让配套脚本运行 agy usage，向 Google 服务器查询你的额度。检查过于频繁可能触发限流，或在你的账号上显得异常。Nommeter 本身仍不联网。";
+
+/* Accounts page, round 3 */
+"%@ folders" = "%@ 文件夹";
+"A small plugin that runs inside Claude Code. While a session is open it saves the 5-hour and weekly limit numbers Claude Code reports into ~/.claude/nommeter/." = "在 Claude Code 里运行的小插件。会话打开期间，它把 Claude Code 汇报的 5 小时和每周额度数字保存到 ~/.claude/nommeter/。";
+"A small script that ./antigravity-companion/install.sh puts in ~/.local/share/nommeter/. It gets your limits from the official agy command, agy usage --json, which uses no tokens." = "由 ./antigravity-companion/install.sh 放进 ~/.local/share/nommeter/ 的小脚本。它通过官方 agy 命令 agy usage --json 获取额度，这个命令不消耗 Token。";
+"Antigravity helper" = "Antigravity 配套脚本";
+"Antigravity keeps its sessions in ~/.gemini. Only add a folder to read logs you moved or copied from another Mac. They are counted with the same account." = "Antigravity 的会话默认放在 ~/.gemini。只有想补读搬动过或从其他 Mac 拷来的日志时才需要添加；额外目录会合并计入同一个账号。";
+"Any limits when agy is not installed or not signed in." = "agy 没装或没登录时的任何额度。";
+"Anything while Claude Code is closed: the numbers update only while a session is open." = "Claude Code 关闭期间的任何情况：数字只在会话打开时更新。";
+"Asking Google for your limits uses agy’s own sign-in, so that part goes online. Nommeter itself has no network access." = "向 Google 查询额度用的是 agy 自己的登录，所以这一步会联网。Nommeter 本身没有网络权限。";
+"Copilot CLI keeps its data in ~/.copilot. Only add a folder if you moved it: choose the folder that contains session-state. Only its logs are read." = "Copilot CLI 的数据默认放在 ~/.copilot。只有搬动过才需要添加：请选包含 session-state 的文件夹。只会读取其中的日志。";
+"Every minute or two it also saves a “still alive” time, so Nommeter can tell you when it has stopped reporting." = "每隔一两分钟，它还会记一个“仍在运行”的时间，这样它停止汇报时 Nommeter 能提醒你。";
+"Hidden from the list" = "已从列表隐藏";
+"How the Antigravity helper works and what it can access" = "Antigravity 配套脚本如何运作、能访问什么";
+"How the Claude mod works and what it can access" = "Claude 插件如何运作、能访问什么";
+"Kimi CLI keeps its sessions in ~/.kimi (or ~/.kimi-code). Only add a folder if you moved them: choose the folder that contains sessions. Only its logs are read." = "Kimi CLI 的会话默认放在 ~/.kimi（或 ~/.kimi-code）。只有搬动过才需要添加：请选包含 sessions 的文件夹。只会读取其中的日志。";
+"Limits come from an optional helper and may change if the agy command changes. Usage is read from local session logs." = "额度来自一个可选的配套脚本，agy 命令改动后可能失效。用量则读取本地会话日志。";
+"More sources" = "更多来源";
+"Nommeter can read ~/.gemini/nommeter/ and write only the request file and your refresh-interval choice inside its requests folder. The script sits where Nommeter can’t write, so the app can’t change what runs outside its sandbox." = "Nommeter 可以读取 ~/.gemini/nommeter/，只能在其 requests 文件夹里写请求文件和你选的刷新间隔。脚本放在 Nommeter 写不到的位置，所以 App 无法改动沙箱外运行的代码。";
+"Nommeter only reads those files. It never talks to Claude Code or Anthropic itself." = "Nommeter 只读取这些文件，自己从不与 Claude Code 或 Anthropic 通信。";
+"OpenCode keeps its data in ~/.local/share/opencode. Only add a folder if you moved it: choose the folder that contains opencode.db. Only its logs are read." = "OpenCode 的数据默认放在 ~/.local/share/opencode。只有搬动过才需要添加：请选包含 opencode.db 的文件夹。只会读取其中的日志。";
+"It also installs a small Antigravity plugin, nommeter-limits, that the app, the IDE and agy all load. When a reply ends it only checks how old the numbers are and, if they are older than the time above, touches a request file." = "它还会安装一个轻量 Antigravity 插件 nommeter-limits，桌面端、IDE 和 agy 都会加载。每次回复结束时，插件只检查额度距离上次更新过去了多久，超过上面设的间隔才碰一下请求文件。";
+"Otherwise it runs only when asked: a background item with no timer starts it when the request file changes, at most once a minute." = "其余时候只在被请求时运行：一个没有定时器的后台项目，在请求文件被更新时才启动脚本，每分钟最多一次。";
+"Reads your plan type (Pro, Max, Team, Enterprise) from ~/.claude.json: only the organization type and rate-limit tier." = "从 ~/.claude.json 读取你的套餐类型（Pro、Max、Team、Enterprise）：只读组织类型和速率限制档位。";
+"Refresh now" = "立即刷新";
+"The script runs outside the sandbox and saves limits in ~/.gemini/nommeter/. Installation adds the script in ~/.local/share/nommeter/, a LaunchAgent in ~/Library/LaunchAgents/, an agy status line and a plugin in ~/.gemini/config/plugins/." = "脚本在沙箱外运行，将额度写入 ~/.gemini/nommeter/。安装时会在 ~/.local/share/nommeter/ 放置脚本，在 ~/Library/LaunchAgents/ 添加启动配置，设置 agy 状态栏并在 ~/.gemini/config/plugins/ 安装插件。";
+"Show in list" = "显示在列表中";
+"Hide from list" = "从列表隐藏";
+"It stays available under More sources." = "它仍可在“更多来源”里找到。";
+"There is no timer. The helper checks when you open the menu or the main window, and when a reply finishes in Antigravity, only if the numbers are older than this." = "没有定时器。只有打开菜单、打开主窗口，或在 Antigravity 里一条回复结束时，如果距离上次更新已超过这个时间，才会触发检查。";
+"These have their own limits and settings. They are only hidden from the list on the left; nothing else changes." = "它们有自己的额度和设置，只是从左边的列表里隐藏，其他都不变。";
+"These sources only report usage from local logs, and support for them is still in testing, so they may be unstable. The switch counts them in totals, charts and reports; saved history is kept." = "这些来源只提供本地日志里的用量，支持仍在测试阶段，可能不稳定。开关决定是否计入合计、图表和报表，已保存的历史会保留。";
+"To remove it, run ./antigravity-companion/uninstall.sh." = "要移除它，请运行 ./antigravity-companion/uninstall.sh。";
+"Usage-only sources" = "仅提供用量的来源";
+"Which account the numbers belong to. The Antigravity app and the IDE don’t log it, and agy can switch accounts, so everything counts as one account." = "数字属于哪个账号。Antigravity 桌面端和 IDE 不记录账号，agy 又可以切换账号，所以目前一律按同一个账号算。";
+"While you use agy in a terminal, a status-line hook records the numbers too. Installing adds that hook to agy’s settings file." = "你在终端里使用 agy 时，状态栏回调也会记录这些数字。安装时会把这个回调加进 agy 的设置文件。";
+"With the periodic lookup, its only network contact is Anthropic’s usage address, made by Claude Code with its own sign-in. The mod gets an opaque handle, never a token." = "开启定期查询后，它唯一的联网对象是 Anthropic 的用量地址，由 Claude Code 用自己的登录发起。插件拿到的是不透明的句柄，从不接触令牌。";
+"With “Session + periodic lookup”, the mod also asks Claude Code every 15 minutes to look up your usage at Anthropic, which adds model-specific weekly limits." = "选“本地会话 + 定期查询”时，插件还会每 15 分钟请 Claude Code 向 Anthropic 查询用量，这样能多出按模型区分的每周额度。";
+"Writes only inside ~/.claude/nommeter/." = "只写入 ~/.claude/nommeter/。";
+"Your conversations, prompts and code." = "你的对话、提示词和代码。";
+"Your email, sign-in credentials and conversations. The file holds only model group names, window lengths, percentages, reset times and plan tier." = "你的邮箱、登录凭证和对话。文件里只有模型组名称、窗口时长、百分比、重置时间和套餐档位。";
+"Your name, email, account or organization IDs, and sign-in tokens." = "你的姓名、邮箱、账号或组织 ID，以及登录令牌。";
+"How it works" = "工作方式";
+"What it can do" = "能做什么";
+"What it can't see" = "看不到什么";
+"OpenCode usage is read from its local session database." = "OpenCode 的用量读取自它的本地会话数据库。";
+"Copilot CLI usage is read from local session logs. Local logs don't show plan limits." = "Copilot CLI 的用量读取自本地会话日志。本地日志不显示套餐额度。";
+"Qwen Code usage is read from local session logs. Local logs don't show plan limits." = "Qwen Code 的用量读取自本地会话日志。本地日志不显示套餐额度。";
+"Kimi CLI usage is read from local session logs. Local logs don't show plan limits." = "Kimi CLI 的用量读取自本地会话日志。本地日志不显示套餐额度。";
+"DeepSeek Harness usage is read from local session logs. Local logs don't show plan limits." = "DeepSeek Harness 的用量读取自本地会话日志。本地日志不显示套餐额度。";
+"Gemini CLI usage is read from local session logs. Local logs don't show plan limits." = "Gemini CLI 的用量读取自本地会话日志。本地日志不显示套餐额度。";
+"Adding another folder isn't supported for this source yet." = "这个来源暂时不支持添加其他文件夹。";
+"Show in widget" = "在小组件中显示";
+"The quota widget has room for three rows. Each model group counts as one." = "额度小组件最多放三行,每个模型组算一行。";
+"Model groups" = "模型组";
+"Expand all" = "全部展开";
+
+/* Antigravity parity */
+"Antigravity limits" = "Antigravity 额度";
+"One account only. Make sure agy is signed in to the same Google account as the Antigravity app or IDE: signing in to another one replaces these limits, and usage from both accounts is counted together." = "仅支持单账号。请确保 agy 与 Antigravity 桌面端或 IDE 登录同一个 Google 账号：切换账号会直接覆盖这份额度，两边用量也会合并在一起。";
+"Antigravity was used %@, but its helper hasn't reported since %@. Check Dashboard → Accounts → Antigravity." = "%@使用了 Antigravity，但配套脚本自%@以来一直未汇报新额度。请前往“主窗口 → 账号 → Antigravity”查看。";
+"Antigravity logs found" = "已找到 Antigravity 日志";
+"No Antigravity logs yet" = "暂未找到 Antigravity 日志";
+"Antigravity limits received" = "已收到 Antigravity 额度";
+"No Antigravity limits yet" = "暂未收到 Antigravity 额度";
+
+/* OpenCode codenamed models */
+"OpenCode sometimes runs a model under a codename until its maker reveals it. Those tokens count towards OpenCode totals, but Nommeter doesn't guess the model or a price: they stay out of model breakdowns unless you show them below." = "OpenCode 有时会先用代号运行尚未公开的模型。这些 Token 仍计入 OpenCode 总量，但 Nommeter 不会猜测代号背后的模型，也不会计价：除非在下面打开显示，否则它们不会出现在模型明细里。";
+"Show codenamed models by name" = "按代号显示匿名模型（计入 Token，不计费）";
+"Codenamed models appear in model breakdowns by their codename. They stay unpriced, so only their token counts are shown." = "打开后，代号模型会以原名出现在模型明细里。它们仍不计费，只显示 Token。";
+
+/* Onboarding platform flow */
+"Which platforms do you use? We'll set up only the ones you pick." = "先选一下你平时用哪些平台，下面只配置你勾选的这几个。";
+"Choose your platforms" = "选择使用的平台";
+"Codex, Claude Code and Antigravity are the main platforms with both usage and plan limits." = "Codex、Claude Code 与 Antigravity 为主要平台，同时提供用量统计与套餐额度。";
+"Local logs & limits · Ready out of the box" = "本地日志与额度 · 开箱即用";
+"Local logs · Plugin needed for limits" = "本地日志 · 额度需安装插件";
+"Local logs · Helper needed for limits" = "本地日志 · 额度需配套脚本";
+"Detected" = "已检测到";
+"Also detected local logs for %@. They are counted automatically; manage them in Accounts → More sources." = "另外已检测到 %@ 的本地日志，会自动计入统计；可在“账号 → 更多来源”中管理。";
+"Currently, %@ only track usage and are in beta." = "目前 %@ 仅支持用量统计，属于测试版功能。";
+"Manage other local usage sources in Accounts → More sources." = "在“账号 → 更多来源”中管理其他本地用量来源。";
+"Currently, these sources only track usage and are in beta." = "目前这些来源仅支持用量统计，属于测试版功能。";
+"Codex limits come straight from its logs — nothing extra to install." = "Codex 的用量与额度都直接从本地日志读取，不用额外安装任何插件。";
+"Give your Codex accounts custom names if you like, or leave them blank to use the plan name." = "如有需要可给 Codex 账号起别名，留空则显示套餐默认名称。";
+"Extra Codex folders can be added later in Accounts → Codex." = "如需补充其他 Codex 数据目录，后续可在“账号 → Codex”中添加。";
+"Claude Code doesn't log its plan limits, so a small plugin brings them over." = "Claude Code 不把套餐额度写进本地日志，需要装一个小插件来同步。";
+"Costs come from local logs; the optional Claude Code plugin reports 5-hour and weekly limits." = "用量直接读取本地日志；安装可选插件后可同步 5 小时与每周额度。";
+"Antigravity's limits come from the official agy CLI helper — Nommeter itself stays offline." = "Antigravity 额度通过官方 agy CLI 的配套脚本获取，Nommeter 本身依然完全离线。";
+"Costs come from local transcripts; the optional companion helper keeps 5-hour and weekly limits up to date." = "用量读取本地会话记录；安装配套脚本后，桌面端、IDE 与 CLI 会自动同步更新 5 小时和每周额度。";
+"The Antigravity helper is already working. Nothing to install." = "Antigravity 配套脚本已经在工作了，无需再安装。";
+"Install the official agy CLI and the companion helper in a terminal:" = "在终端里安装官方 agy CLI 与配套脚本：";
+"If you use Antigravity later, install agy and the companion helper in a terminal:" = "如果之后使用 Antigravity，可在终端里安装 agy 与配套脚本：";
+"Once installed, \"No Antigravity limits yet\" turns green automatically. You can also skip this and set it up later in Accounts → Antigravity." = "安装完成后，“暂未收到 Antigravity 额度”会自动变为绿色；也可以先跳过，之后在“账号 → Antigravity”配置。";
+"Only Gemini is shown in the menu panel by default to keep it compact. Dashboard always shows all groups, and you can change this anytime in Accounts → Antigravity." = "为保持菜单紧凑，默认仅显示 Gemini 额度。主窗口总览仍会展示全部模型组，随时可在“账号 → Antigravity”调整。";
+"Butter cookie" = "黄油曲奇";
+"Strawberry milk" = "草莓牛奶";
+"Matcha latte" = "抹茶拿铁";
+"Blueberry cream" = "蓝莓奶油";
+"Taro pudding" = "香芋布丁";
+"Vanilla milk" = "香草牛奶";
+"Hot chocolate" = "热巧克力";
+"History changed. Review the counts and try again." = "历史记录有变动，请重新核对数量后再试。";
+"Could not restore quota history on disk. A safety copy is available in Data." = "未能恢复磁盘上的额度历史。你可以在“数据”中找到安全副本。";
+"Standard prices" = "标准价格";
+"Find a model" = "搜索模型";
+"Edit…" = "编辑…";
+"Input %@ · Output %@" = "输入 %@ · 输出 %@";
+"No matching models." = "没有匹配的模型。";
+"Show custom JSON file…" = "在访达中显示自定义价格文件（JSON）…";
+"Check the model ID and prices. Use nonnegative numbers." = "请检查模型 ID 和价格。价格必须是大于或等于 0 的数字。";
+"Prices changed outside this editor. Reopen it and try again." = "价格文件已在其他地方修改。请重新打开编辑窗口后再试。";
+"Custom price" = "自定义价格";
+"Model ID" = "模型 ID";
+"USD per million tokens. Input and output are required. Leave cache read blank if unknown, or enter 0 if free." = "单位为美元 / 百万 Token。输入和输出价格必填。缓存读取价格未知时留空，免费则填 0。";
+"Base rates" = "基础价格";
+"Cannot read your price file. Check the JSON before saving." = "无法读取价格文件。请先检查 JSON 格式。";
+"From %ld prompt tokens" = "输入达到 %ld Token 时";
+"From %@" = "从 %@ 起";
+"Cache writes" = "缓存写入";
+"Blank uses the input rate. Existing thresholds and multipliers are preserved." = "留空时按输入价格计算。已有的阶梯门槛和倍率保持不变。";
+"Remove override…" = "移除自定义价格…";
+"Remove override" = "移除自定义价格";
+"Remove this custom price?" = "移除这条自定义价格？";
+"The standard price will apply if available." = "如果有标准价格，将恢复使用标准价格。";
+"Save" = "保存";
+"This model already has a price. Select Edit in the list." = "这个模型已有价格，请在列表中选择“编辑”。";
+"Add price…" = "添加价格…";
+"USD per million tokens. Custom prices apply to saved usage and future replies." = "单位为美元 / 百万 Token。自定义价格会用于计算历史和今后的费用。";
+"Input" = "输入";
+"5 minutes" = "5 分钟";
+"1 hour" = "1 小时";
+
+"Remote usage (Experimental)" = "远程用量（测试功能）";
+"Preview a Codex usage export before adding it to history. Imported usage is listed under Remote Codex (unassigned)." = "先预览 Codex 用量文件，再确认是否计入历史。导入的用量会列在「远程 Codex（未分配账号）」下。";
+"Remote Codex (unassigned)" = "远程 Codex（未分配账号）";
+"Preview remote usage…" = "预览远程用量…";
+"Tokens to add" = "新增 Token";
+"Duplicates skipped" = "跳过的重复记录";
+"Conflicts skipped" = "跳过的冲突记录";
+"Outside history retention" = "超出历史保留期";
+"Unreadable source logs" = "无法读取的源日志";
+"Import usage" = "导入用量";
+"Added %ld remote responses." = "已添加 %ld 条远程回复。";
+
+"SSH host alias" = "SSH 主机别名";
+"Copy export command" = "复制导出命令";
+"1. Export from an SSH host" = "1. 从 SSH 主机导出";
+"Enter an SSH alias you already use, then paste the command into Terminal on this Mac." = "填写 ~/.ssh/config 中 Host 后面的名字，例如 nd-tiny。将复制的命令粘贴到这台 Mac 的终端。";
+"2. Preview the export" = "2. 预览导出的用量";
+"Find the JSON file in Nommeter Exports in your home folder." = "在个人文件夹的 Nommeter Exports 目录中选择 JSON 文件。";

@@ -1,0 +1,11 @@
+{
+  "nommeter-limits": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "/usr/bin/python3 ~/.local/share/nommeter/antigravity-limits.py hook-stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

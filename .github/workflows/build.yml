@@ -1,0 +1,48 @@
+# Builds both apps on every push and pull request and runs the checks that need no Claude Code or logs.
+# The offline build fails here if any networking API or entitlement slips in (scripts/check-offline.sh).
+name: Build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Tools
+        run: |
+          xcodebuild -version
+          swiftc --version
+          brew list --versions zstd || brew install zstd
+
+      - name: Strings and price table
+        run: |
+          python3 scripts/check-strings.py
+          python3 scripts/check-prices.py --table-only
+
+      - name: OpenCode checks
+        run: ./scripts/check-opencode.sh
+
+      - name: Offline build (checked for network code and entitlements)
+        run: ./scripts/build-app.sh --offline
+
+      - name: Default build
+        run: ./scripts/build-app.sh
+
+      # Zipped with ditto so the executables keep their permissions and signatures (ad hoc).
+      - name: Zip the app
+        run: ditto -c -k --keepParent "build/Nommeter.app" "build/Nommeter.zip"
+
+      - name: Keep the apps
+        uses: actions/upload-artifact@v4
+        with:
+          name: Nommeter-apps
+          path: build/*.zip
+          retention-days: 7

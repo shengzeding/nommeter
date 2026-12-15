@@ -1,0 +1,6 @@
+{
+  "name": "nommeter-limits",
+  "version": "1.0.0",
+  "description": "Asks Nommeter's helper for fresh Antigravity limits when a reply ends. Never runs agy itself.",
+  "author": "Nommeter"
+}

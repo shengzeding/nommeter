@@ -1,0 +1,5 @@
+{
+  "name": "nommeter-limits",
+  "version": "0.3.0",
+  "description": "Saves your Claude plan limits (5-hour, weekly, per-model) to ~/.claude/nommeter/claude-limits.json for the Nommeter menu bar app"
+}

@@ -1,0 +1,1159 @@
+"Language" = "Language";
+"System language" = "System default";
+"Nommeter · Usage & Settings" = "Nommeter · Usage & Settings";
+"Section" = "Section";
+"Daily usage" = "Daily usage";
+"Advanced stats" = "Advanced stats";
+"Reports" = "Reports";
+"Settings" = "Settings";
+"Appearance" = "Appearance";
+"Menu panel skin" = "Panel theme";
+"Quota display" = "Quota meter";
+"Dial layout" = "Dial layout";
+"Side by side" = "Side by side";
+"Concentric" = "Concentric";
+"Classic bars" = "Classic bars";
+"System" = "System";
+"Desk Journal" = "Desk Journal";
+"Cream Candy" = "Cream Candy";
+"Pixel Pocket" = "Pixel Pocket";
+"Moon Jelly" = "Moon Jelly";
+"Ink & Paper" = "Ink & Paper";
+"Sakura Soda" = "Sakura Soda";
+"Sea Glass" = "Sea Glass";
+"Apricot Picnic" = "Apricot Picnic";
+"Bluebell Mist" = "Bluebell Mist";
+"Pistachio Milk" = "Pistachio Milk";
+"Rosewood Cocoa" = "Rosewood Cocoa";
+"Night" = "Night";
+"Menu bar" = "Menu bar";
+"Show limits for" = "Show limits for";
+"Automatic" = "Automatic";
+"Expand activity calendar" = "Expand activity calendar";
+"Claude limits" = "Claude limits";
+"Collect limits from" = "Limit source";
+"Uses limits already reported by Claude Code sessions. Model-specific weekly limits may be unavailable." = "Reads limits reported by Claude Code sessions. Per-model weekly limits may not appear.";
+"The Claude mod also asks Anthropic for limits every 15 minutes while a Claude Code session is active." = "Also checks Anthropic every 15 minutes while Claude Code is running.";
+"Local session only" = "Local sessions only";
+"Session + periodic lookup" = "Sessions + 15-min checks";
+"Open at login" = "Launch at login";
+"Open at Login" = "Launch at Login";
+"needs approval in System Settings > General > Login Items" = "approve in System Settings > General > Login Items";
+"not found (run the installed copy in ~/Applications)" = "not found (open the copy installed in ~/Applications)";
+"unknown" = "unknown";
+"Range" = "Range";
+"Date" = "Date";
+"Show" = "Filter";
+"All providers" = "All providers";
+"Codex · All accounts" = "Codex · All accounts";
+"Reading local logs…" = "Scanning logs…";
+"No recorded usage in the completed days" = "No usage recorded through yesterday";
+"No recorded usage" = "No usage recorded";
+"Responses" = "Replies";
+"Tokens" = "Tokens";
+"tokens" = "tokens";
+"active days" = "active days";
+"Hourly estimated cost" = "Hourly cost";
+"Time" = "Time";
+"Provider" = "Provider";
+"Active days" = "Active days";
+"Input from cache" = "Cached input";
+"By model" = "By model";
+"Unpriced" = "Unpriced";
+"Cost change waterfall" = "Cost change breakdown";
+"Response cost concentration" = "Cost concentration";
+"Prior" = "Prior";
+"Latest" = "Latest";
+"Output" = "Output";
+"Component" = "Component";
+"From" = "From";
+"To" = "To";
+"Break down change in" = "Metric";
+"No model changed by at least one cent." = "No model changed by $0.01 or more.";
+"Ranked response share" = "Replies (highest cost first)";
+"Cost share" = "Cost share";
+"Responses, most expensive first" = "Replies, highest cost first";
+"Cumulative cost" = "Cumulative cost";
+"Top 10% breakdown" = "Top 10% replies";
+"No priced spend in this period." = "No priced usage in this period.";
+"Change in daily cost" = "Daily cost trend";
+"Theil–Sen trend · historical estimate" = "Theil–Sen trend";
+"Day" = "Day";
+"Cost distribution by weekday" = "Cost by weekday";
+"25th percentile" = "25th percentile";
+"75th percentile" = "75th percentile";
+"Weekday" = "Weekday";
+"Median" = "Median";
+"Dots show individual days, diamonds show medians. Shaded bands show the middle 50% when a weekday has at least 4 observations." = "Dots are individual days; diamonds are medians. Bands show the middle 50% when a weekday has 4+ days.";
+"Period" = "Period";
+"Containing" = "Date";
+"No recorded usage in this period" = "No usage in this period";
+"Shareable report" = "Report";
+"Save PNG…" = "Save PNG…";
+"Could not save report" = "Couldn't save report";
+"OK" = "OK";
+"Busiest day" = "Busiest day";
+"Cost peak" = "Highest spend";
+"After midnight" = "Late night";
+"Token share · 00:00–06:00" = "00:00–06:00 share";
+"Period comparison available when both complete periods are covered by the saved history." = "Needs two full periods of history to compare.";
+"Your rhythm" = "Daily pace";
+"ACTIVITY · EACH CELL IS ONE DAY" = "ACTIVITY · ONE SQUARE PER DAY";
+"Fewer tokens" = "Less";
+"More" = "More";
+"Activity calendar" = "Activity calendar";
+"Daily tokens" = "Daily tokens";
+"Measure" = "Metric";
+"Account" = "Account";
+"Cycle" = "Cycle";
+"Waiting for a recorded 5-hour quota snapshot." = "Waiting for a 5-hour quota reading.";
+"Minutes" = "Minutes";
+"Median used" = "Median used";
+"Used" = "Used";
+"Indigo dots show observed usage. Teal shows the median and middle 50% where at least 4 earlier cycles were observed." = "Blue dots show recorded usage. Teal shows the median and middle 50% when 4+ past cycles exist.";
+"Missing observations are left blank. Local history covers up to 90 days." = "Gaps indicate no reading. Quota history is kept for 90 days.";
+"Re-read the logs" = "Refresh";
+"Offline" = "Offline";
+"Usage & Settings…" = "Usage & Settings…";
+"Quit Nommeter" = "Quit Nommeter";
+"Last quota update from this account" = "Last quota update";
+"Local session" = "Local session";
+"Waiting for a Claude Code session to report limits. Enable the nommeter-limits mod if needed." = "Waiting for Claude Code limits. Make sure the nommeter-limits plugin is installed.";
+"Cost" = "Cost";
+"Activity · 20 weeks" = "Activity · 20 weeks";
+"Preview · Codex" = "Preview · Codex";
+"Today" = "Today";
+"7 days" = "7 days";
+"30 days" = "30 days";
+"All" = "All";
+"Unknown account" = "Not linked to an account";
+"Weekly" = "Weekly";
+"Monthly" = "Monthly";
+"Yearly" = "Yearly";
+"Uncached input" = "Uncached input";
+"Cache read" = "Cache read";
+"Cache write · 5 min" = "Cache write (5m)";
+"Cache write · 1 hour" = "Cache write (1h)";
+"Reset time unavailable" = "Reset time unknown";
+"Reset" = "Reset";
+"Not started" = "Not started";
+"just now" = "just now";
+"Session" = "Session";
+"5h" = "5h";
+"Quota" = "Quota";
+"Activity" = "Activity";
+"5 hours" = "5 hours";
+"No quota observations yet" = "No quota data yet";
+"Reset due" = "Reset due";
+"Open Nommeter to load activity" = "Open Nommeter to load activity";
+"12 weeks of activity. Brighter squares indicate more tokens." = "Last 12 weeks. Brighter squares mean more tokens.";
+"Compare 5-hour and weekly limits across Codex, Claude and Antigravity." = "Track 5-hour and weekly limits for Codex, Claude and Antigravity.";
+"See 12 weeks of local AI coding activity." = "Last 12 weeks of local AI coding activity.";
+"English" = "English";
+"Simplified Chinese" = "Simplified Chinese";
+"Pet the kitten" = "Pet the kitten";
+
+"Double-decker Biscuit Tin" = "Double-decker Biscuit Tin";
+"Your menu bar account’s 5-hour and weekly quota in two layers of bear biscuits." = "5-hour and weekly limits for your menu bar account, stacked in two biscuit trays.";
+
+/* Menu panel */
+"No limits found yet." = "No limits found yet.";
+"Updated %@" = "Updated %@";
+"Collapse" = "Collapse";
+"Expand" = "Expand";
+"%ld%% left" = "%ld%% left";
+"Remaining quota matches an even pace." = "Right on pace.";
+"Remaining quota is %ld percentage points above an even pace." = "%ld%% ahead of an even pace.";
+"Remaining quota is %ld percentage points below an even pace." = "%ld%% behind an even pace.";
+"Est. empty in %@" = "Runs out in ~%@";
+"On pace" = "On pace";
+"Room to spare" = "Plenty left";
+"As of %@ · %@" = "Updated %@ · %@";
+"Since %@" = "Since %@";
+
+/* Report poster */
+"In progress" = "In progress";
+"Completed period" = "Completed";
+"%@ · Records %@ – %@ · Local time" = "%@ · %@ – %@ · Local time";
+"WEEKLY REPORT" = "WEEKLY REPORT";
+"MONTHLY REPORT" = "MONTHLY REPORT";
+"YEARLY REPORT" = "YEARLY REPORT";
+"Models that shaped this week" = "Top models this week";
+"Models that shaped this month" = "Top models this month";
+"Models that shaped this year" = "Top models this year";
+"Cost change vs previous weekly period · %@" = "vs. prior week · %@";
+"Cost change vs previous monthly period · %@" = "vs. prior month · %@";
+"Cost change vs previous yearly period · %@" = "vs. prior year · %@";
+
+/* Daily usage */
+"%@ / week" = "%@ / wk";
+
+/* Advanced stats */
+"%@ vs %@" = "%@ vs. %@";
+"This comparison needs %ld complete days of history for this selection." = "Needs %ld full days of history to compare.";
+"The top %@ of %@ priced responses account for %@ of estimated cost." = "Top %@ of %@ priced replies make up %@ of total cost.";
+
+/* Usage comparison */
+"No recorded usage in the previous %ld days." = "No usage in the prior %ld days.";
+
+/* Quota history */
+"Resets %@ · %ld observed time bins" = "Resets %@ · %ld readings";
+"%@%% used · %ld prior cycles" = "%@%% used · %ld past cycles";
+"Dots show observed usage. No time bin has 4 comparable earlier cycles yet (%ld earlier cycles recorded)." = "Dots show recorded usage. Need 4+ past cycles for a typical range (%ld recorded so far).";
+
+/* Annual calendar */
+"Weeks start on %@ · Outlined days are outside recorded coverage" = "Weeks start %@ · Outlined days have no recorded history";
+"Activity in %@" = "Activity in %@";
+
+/* Times */
+"Resets in %ldd %ldh" = "Resets in %ldd %ldh";
+"Resets in %ldh %02ldm" = "Resets in %ldh %02ldm";
+"Resets in %ldm" = "Resets in %ldm";
+"%ldd %ldh" = "%ldd %ldh";
+"%ldh %02ldm" = "%ldh %02ldm";
+"%ldm" = "%ldm";
+"%ldm ago" = "%ldm ago";
+"%ldh ago" = "%ldh ago";
+"%ldd ago" = "%ldd ago";
+"%ld-day" = "%ld-day";
+"%ld-hour" = "%ld-hour";
+"%ld-min" = "%ld-min";
+
+/* Quota styles */
+"Play with the train" = "Tap the train";
+"Play with the biscuits" = "Poke the biscuits";
+"Look at the night sky" = "Watch the night sky";
+"Tap out a beat" = "Tap a beat";
+"Play with the pixel bear" = "Poke the pixel bear";
+"Jewel Dial" = "Jewel Dial";
+"Greenhouse" = "Greenhouse";
+"Lunar Port" = "Lunar Port";
+"Studio VU" = "Studio VU";
+"Dot Matrix" = "Dot Matrix";
+"Butter Biscuit Bag" = "Butter Biscuit Bag";
+"Open the biscuit bag" = "Open the biscuit bag";
+"Bear Biscuits" = "Bear Biscuits";
+"Mountain Railway" = "Mountain Railway";
+"Box Kitten" = "Box Kitten";
+"Show this quota in the illustration" = "Show this window in the illustration";
+"left" = "left";
+
+/* Fitting room */
+"Skin fitting room" = "Customize look";
+"Sample quota left" = "Preview quota";
+"Cancel" = "Cancel";
+"Apply style" = "Apply";
+
+/* Codex folders */
+"Choose a Codex folder (the one that contains “sessions”)." = "Select a Codex folder containing “sessions”.";
+"Add" = "Add";
+
+/* Settings */
+"Accounts" = "Accounts";
+"Codex accounts are told apart by the account each session signs in with and named after their plan. Leave a name empty to use the plan name." = "Codex accounts are detected from session sign-ins and default to the plan name. Leave blank to keep the default.";
+"Codex folders" = "Codex folders";
+"Default" = "Default";
+"Remove" = "Remove";
+"Can't be opened. Add it again if it moved." = "Can't open folder. Re-add it if it moved.";
+"Add folder…" = "Add folder…";
+"Only needed if you run Codex with another home folder. Only its session logs are read." = "Only needed for a custom Codex home folder. Reads session logs only.";
+"The widget has room for three accounts. Claude keeps its row while it is on." = "The widget fits up to 3 accounts. Claude keeps its slot while enabled.";
+"Bars (default)" = "Bars (default)";
+"Follow quota display" = "Match quota meter";
+"Menu bar icon" = "Menu bar icon";
+"Could not save collection mode. %@" = "Couldn't save mode. %@";
+
+/* Biscuit widget */
+"Refresh due" = "Refresh due";
+"5-hour quota left: %@, weekly quota left: %@" = "5-hour: %@ left, weekly: %@ left";
+"Awaiting quota" = "Waiting for quota";
+"5h stamp" = "5h";
+
+/* Quota and activity widgets */
+"Quota observed %@ ago" = "Updated %@ ago";
+"%@: Scheduled reset passed, awaiting a new observation" = "%@: Reset passed, waiting for new data";
+"%@ left" = "%@ left";
+"%@: %@ remaining" = "%@: %@ left";
+"%@: No observation" = "%@: No data";
+"%@ · %@ may run out by %@" = "%@ · %@ may run out around %@";
+"1 active day this week" = "1 active day this week";
+"%ld active days this week" = "%ld active days this week";
+
+/* Online features */
+"Online features off" = "Online features off";
+"Online features" = "Online features";
+"No online features yet. Each one will be listed here, off until you turn it on." = "No online features available yet. Every feature starts off until enabled.";
+
+/* Footer */
+"· Claude mod checks limits online" = "· Claude plugin checks online";
+"Claude Code, not this app, asks Anthropic for your limits every 15 minutes using its own sign-in. Turn it off in Dashboard → Accounts → Claude." = "Claude Code checks Anthropic every 15 minutes using its own sign-in. Turn off in Dashboard → Accounts → Claude.";
+
+/* Claude accounts */
+"Account %ld" = "Account %ld";
+
+/* Stale Claude limits */
+"Last updated %@, but Claude Code was used %@" = "Limits from %@, last used %@";
+"These numbers may be out of date. The nommeter-limits plugin may have stopped working, often after a Claude Code update. Update it with: claude plugin update nommeter-limits@nommeter-local" = "Limits look stale. The plugin sometimes breaks after a Claude Code update. Run: claude plugin update nommeter-limits@nommeter-local";
+"May be out of date" = "May be stale";
+"Claude accounts are told apart by the account and organization each session signs in with, so one email on two plans counts as two." = "Detected by account and organization, so one email on two plans appears separately.";
+"Choose a Claude folder (the one that contains “projects”)." = "Select a Claude folder containing “projects”.";
+"Claude folders" = "Claude folders";
+"Add…" = "Add…";
+"Only needed if you run Claude Code with another folder (CLAUDE_CONFIG_DIR), for example for a second account. Only its transcripts are read." = "Only needed for a custom CLAUDE_CONFIG_DIR (e.g., a second account). Reads session logs only.";
+"Claude Code also keeps sessions in %@." = "Found extra Claude Code sessions in %@.";
+"Add this folder so its sessions' limits and costs can be told apart by account. Only its transcripts are read." = "Add this folder to track its limits and costs separately. Reads session logs only.";
+"The bundled price table is missing, so costs can't be worked out." = "Bundled price table is missing, so costs can't be calculated.";
+"Prices" = "Pricing";
+"Price table" = "Price table";
+"Missing" = "Missing";
+"Your prices" = "Custom prices";
+"No price · %@ tokens" = "Unpriced · %@ tokens";
+"Edit your prices…" = "Edit custom prices…";
+"Prices are in US dollars per million tokens. Your prices win over the table, and a name also covers longer model names that start with it. Changes apply at the next refresh." = "USD per million tokens. Custom prices override the built-in table, and prefixes match versioned model names. Applies on next refresh.";
+"%@ tokens from %ld models have no price and aren't in the total." = "Cost excludes %@ tokens across %ld models with incomplete pricing.";
+"Add their prices in Settings → Prices." = "Add pricing in Settings → Pricing.";
+"No price" = "Unpriced";
+"Downloaded" = "Downloaded";
+"Could not read %@: it isn't valid JSON." = "Couldn't read %@: invalid JSON.";
+"Left out the price of %@ in %@: a number is missing, negative or not finite." = "Skipped %@ in %@: invalid or missing price value.";
+"“models” in %@ isn't an object, so none of its prices are used." = "Skipped %@: “models” must be a JSON object.";
+"%@ may be out of date" = "%@ may be stale";
+"Prices updated to %@." = "Prices updated (%@).";
+"Prices are up to date (%@)." = "Prices are up to date (%@).";
+"This build has no repository to check." = "No repository configured in this build.";
+"Nothing published there yet." = "No releases published yet.";
+"The server answered %ld." = "Server returned HTTP %ld.";
+"The answer was too large and was ignored." = "Response was too large and was ignored.";
+"Couldn't connect: %@" = "Connection failed: %@";
+"The downloaded price table was rejected: %@." = "Downloaded price table was rejected: %@.";
+"The release information couldn't be read." = "Couldn't parse release info.";
+"This build has no repository set, so these features have nothing to check." = "No repository configured in this build.";
+"Checking…" = "Checking…";
+"Check now" = "Check now";
+"Open release page" = "View release";
+"Online: %@" = "Online: %@";
+"Version %@ is available" = "Version %@ available";
+"Opens the release page. Nothing is downloaded automatically." = "Opens the release page. Nothing downloads automatically.";
+"Version %@ is available." = "Version %@ is available.";
+"Up to date (%@)." = "Up to date (%@).";
+"Check for updates…" = "Check for updates…";
+"Open releases page…" = "Open releases page…";
+"Updates" = "Updates";
+"You're up to date (v%@)." = "You're up to date (v%@).";
+"Nommeter is on the latest published release." = "Nommeter is on the latest published release.";
+"Couldn't check for updates." = "Couldn't check for updates.";
+"Later" = "Later";
+"Check for new versions" = "Check for updates";
+"Once a day, asks GitHub for the newest release of this app. Nothing is downloaded or installed." = "Checks GitHub once a day for new releases. Nothing downloads or installs automatically.";
+"Update the price table" = "Auto-update price table";
+"Once a day, downloads the price table from this app's repository. It replaces the built-in table only when it is newer; turning this off goes back to the built-in table." = "Downloads newer price tables from the repository once a day. Turning this off reverts to the built-in table.";
+"update check" = "updates";
+"price table" = "pricing";
+", " = ", ";
+"Online features on" = "Online features on";
+"Requests carry no account or usage details: only the app's name and version. Like any connection, they reveal this Mac's IP address to GitHub." = "Requests send only the app name and version, never account or usage data. GitHub sees your IP address as with any request.";
+"General" = "General";
+"Codex" = "Codex";
+"Claude" = "Claude";
+"Menu panel" = "Menu panel";
+"No Codex accounts found yet." = "No Codex accounts found yet.";
+"No Claude accounts found yet." = "No Claude accounts found yet.";
+"One Claude account so far. Names can be set once a second one appears." = "Only one Claude account found so far. Custom names unlock when a second appears.";
+"Notifications" = "Notifications";
+"Open System Settings" = "Open System Settings";
+"Notifications are turned off for this app in System Settings." = "Notifications are disabled in System Settings.";
+"Running low" = "Low quota";
+"When a limit falls to the levels below." = "Alert when remaining quota reaches these thresholds.";
+"Notify at" = "Thresholds";
+"Runs out before the reset" = "Likely to run out";
+"Once per limit period, when the pace so far would use it all up before it resets." = "Alert once per window if current pace will hit 0% before reset.";
+"Limit resets" = "Quota reset";
+"At the reset time, even if the app isn't open then." = "Alert when a quota window resets, even if the app is closed.";
+"Only after it ran low (%ld%% left or less)" = "Only if it dropped to %ld%% or less";
+"Limits stop updating" = "Limits stop updating";
+"When Claude Code or Antigravity is in use but its helper hasn't reported for a while, for example after an update." = "Alert if Claude Code or Antigravity is active but its helper stops reporting.";
+"Notify after" = "Delay";
+"%ld min" = "%ld min";
+"%ld h" = "%ld h";
+"Limits to watch" = "Watch limits";
+"Send test notification" = "Send test";
+"Notifications follow Focus and Do Not Disturb. They are decided on this Mac; nothing is sent anywhere." = "Respects macOS Focus modes. All checks run locally.";
+"5-hour limit" = "5-hour limit";
+"Weekly limit" = "Weekly limit";
+"%ld%% left. %@." = "%ld%% left. %@.";
+"At this pace it runs out in about %@, before it resets in %@." = "At this pace it will run out in ~%@, before resetting in %@.";
+"Reset: the full limit is available again." = "Quota reset. Full limit available.";
+"%@ limits may be out of date" = "%@ limits may be stale";
+"Claude Code was used %@, but the Claude mod hasn't reported since %@. It may need updating; see the panel." = "Claude Code was used %@, but the plugin last reported %@. It may need an update.";
+"Nommeter notifications are on" = "Nommeter notifications enabled";
+"Codex and Claude Code limits and usage, offline." = "Local limits and usage for Codex and Claude Code.";
+"This is how limit notifications will look." = "Quota alerts will look like this.";
+"Press keys…" = "Press shortcut…";
+"Record shortcut" = "Record shortcut";
+"Remove the shortcut" = "Clear shortcut";
+"Open the panel" = "Open menu panel";
+"That shortcut is taken by another app. Try another." = "Shortcut already in use. Try another.";
+"Works from any app. Press Esc to cancel recording." = "Global shortcut. Press Esc to cancel.";
+"Forgets saved usage and limit history. Usage in logs still on this Mac is read again; usage from logs that are gone is lost." = "Clears saved usage and quota history. Logs still on disk will be rescanned; deleted logs cannot be recovered.";
+"Clear History" = "Clear History";
+"Clear History…" = "Clear History…";
+"Clear history" = "Clear history";
+"Clear the saved history?" = "Clear saved history?";
+"History cleared. Reading the logs again." = "History cleared. Rescanning logs…";
+"Version" = "Version";
+"License" = "License";
+"Project" = "Project";
+"Privacy" = "Privacy";
+"About" = "About";
+"It reads only token counts, model names, times and limit percentages from Codex and Claude Code logs, never your conversations or code." = "Reads only token counts, model names, timestamps, and quota numbers from local logs, never your chats or code.";
+"History stays in the app container. Widget data, plugin settings, refresh requests and files you export are saved separately on this Mac." = "History stays in the app container. Widget data, plugin settings, refresh requests and files you export are saved separately on this Mac.";
+"This build can go online only for the features you turn on in Settings → Online features; they send no usage data." = "Network access is limited to features you enable in Settings → Online features. No usage data is sent.";
+"This build has no network access: macOS's sandbox blocks every connection." = "Offline build: the macOS sandbox blocks all network access.";
+"Date & time" = "Date & time";
+"Weeks start on" = "Week starts on";
+"Mac setting (%@)" = "System (%@)";
+"Time zone" = "Time zone";
+"Days, weeks and months in charts, reports and widgets are counted in this time zone." = "Charts, reports, and widgets group days by this time zone.";
+"Updates and shortcut" = "Refresh & shortcut";
+"Re-read logs every" = "Refresh interval";
+"1 minute" = "1 minute";
+"%ld minutes" = "%ld minutes";
+"Show %@" = "Show %@";
+"Data" = "Data";
+"Open in Finder" = "Reveal in Finder";
+"Data folder" = "Data folder";
+"The saved history, your prices and settings files. Nothing here leaves this Mac." = "Saved history, custom pricing, and settings. Stays local.";
+"Export…" = "Export…";
+"Saved %ld rows." = "Exported %ld rows.";
+"Export usage" = "Export CSV";
+"A CSV file with tokens and estimated cost per day, account and model." = "Daily tokens and estimated cost by account and model.";
+"Diagnostics" = "Diagnostics";
+"Copy diagnostics" = "Copy diagnostics";
+"Copied" = "Copied";
+"Versions, counts and settings for a bug report. No names, IDs, file paths or conversation content." = "App version, counts, and settings for bug reports. No names, IDs, paths, or chats.";
+"Feedback" = "Feedback";
+"Report an issue…" = "Report an issue…";
+"Open GitHub Issues in your browser." = "Open GitHub Issues in your browser.";
+"%@ (%@), %@ build" = "%@ (%@), %@ build";
+"offline" = "offline";
+"All accounts are hidden. Show them in Dashboard → Accounts." = "All accounts are hidden. Re-enable them in Dashboard → Accounts.";
+
+"Continue…" = "Continue…";
+"CLEAR" = "CLEAR";
+"Only records still in local logs can be read again. Save a backup first to keep the rest." = "Only records still in local logs can be read again. Save a backup first to keep the rest.";
+"Export usage first…" = "Export CSV first…";
+"I understand this can't be undone." = "I understand this cannot be undone.";
+"Type %@ to confirm:" = "Type %@ to confirm:";
+
+"Biscuit Shop Journal" = "Biscuit Shop Journal";
+
+"Yesterday" = "Yesterday";
+
+"Total" = "Total";
+
+"Usage receipt" = "Usage receipt";
+
+/* Added folders that are refused or not read */
+"This folder holds much more than logs. Pick the Codex or Claude folder inside it." = "This folder is too broad. Pick the Codex or Claude folder inside it.";
+"No Codex session logs were found in this folder. Pick the one that contains “sessions”." = "No Codex logs found here. Pick the folder containing “sessions”.";
+"No Claude Code transcripts were found in this folder. Pick the one that contains “projects”." = "No Claude Code logs found here. Pick the folder containing “projects”.";
+"Not read: it holds no logs, or much more than logs. Remove it and pick the folder with the logs." = "Skipped: contains no logs or is too broad. Remove it and pick the log folder directly.";
+
+/* Keeping history */
+"400 days" = "400 days";
+"2 years" = "2 years";
+"5 years" = "5 years";
+"Forever" = "Forever";
+"Keep history" = "Keep history";
+"Replies from the last 400 days are kept one by one. Older ones whose logs are gone are kept as daily totals per account and model, with the same costs." = "Last 400 days keep per-reply records. Older entries whose logs were deleted roll up into daily totals per account and model.";
+"Remove %ld older responses?" = "Delete %ld older replies?";
+"Those whose logs are gone can't be brought back." = "Replies without local logs cannot be recovered.";
+"This day is kept as daily totals, so the time of day isn't known." = "Stored as daily totals; hourly breakdown isn't available.";
+
+"Focus oven" = "Focus oven";
+
+"View oven" = "Show oven";
+
+"View bake receipt" = "View receipt";
+
+
+"Baking a focus biscuit" = "Baking a bear biscuit";
+
+"Cancel bake" = "Stop baking";
+
+"Fresh from the oven" = "Fresh from the oven";
+
+
+"Replies" = "Replies";
+
+"API equivalent" = "API equivalent";
+
+"Cost excludes models without a price." = "Cost excludes usage that could not be priced.";
+
+
+"Ready to bake" = "Ready to bake";
+"Hide oven" = "Hide oven";
+"Bake for %ld min" = "Bake %ld min";
+"Bake a bear biscuit while you focus." = "Bake a bear biscuit while you focus.";
+"Oven chime" = "Oven chime";
+"Preview chime" = "Test chime";
+"Notify when ready" = "Notify when done";
+"Oven settings" = "Oven settings";
+"You focused for %ld min. View your receipt." = "Focused for %ld min. View your bake receipt.";
+"Classic" = "Classic";
+"Biscuit Shop" = "Biscuit Shop";
+"Live preview" = "Live preview";
+"All options" = "All options";
+"Recommended meters" = "Recommended meters";
+"Top pick" = "Top pick";
+"Back to recommendations" = "Back to recommended";
+"View all options" = "Browse all options";
+"Pomodoro" = "Pomodoro";
+"Start %ld min" = "Start %ld min";
+"Show timer" = "Show timer";
+"View summary" = "View summary";
+"Hide timer" = "Hide timer";
+"Cancel focus" = "Stop timer";
+"Focus complete" = "Session complete";
+"Timer chime" = "Timer chime";
+"Timer settings" = "Timer settings";
+"Complete" = "Done";
+"You focused for %ld min. View your summary." = "%ld min done. View your session summary.";
+"See your remaining focus time and finish time." = "Shows remaining focus time and end time.";
+"Click the illustration · %@" = "Click · %@";
+"Biscuit Shop Combo" = "Biscuit Shop Combo";
+"Oven and biscuit tin. The large widget adds activity and token totals." = "Oven and biscuit tin. Large size adds activity and token totals.";
+
+/* Bakery report */
+"Report style" = "Report style";
+"The Weekly Bakery" = "The Weekly Bakery";
+"The Monthly Bakery" = "The Monthly Bakery";
+"The Yearly Bakery" = "The Yearly Bakery";
+"Top recipes" = "Top recipes";
+"Daily batches" = "Daily batches";
+"Compared with the previous period · %@" = "vs. last time · %@";
+"Thanks for baking!" = "Thanks for baking!";
+
+/* Advanced stats page */
+"At a glance" = "Summary";
+"Through yesterday · %@ – %@" = "Through yesterday · %@ – %@";
+"Cost per active day" = "Cost / active day";
+"%ld of %ld days" = "%ld of %ld days";
+"Longest streak" = "Longest streak";
+"%ld days" = "%ld days";
+"Current streak: %ld days" = "Current streak: %ld days";
+"Streaks count all recorded history, not only this range." = "Calculated across all saved history.";
+"%@ responses · %@ tokens" = "%@ replies · %@ tokens";
+"%@ tokens from models with no price are counted as $0." = "Cost excludes %@ tokens that could not be priced.";
+"Daily cost" = "Daily cost";
+"7-day average" = "7-day avg";
+"Weekly totals" = "Weekly totals";
+"Uncached" = "Uncached";
+"Write 5m" = "Write 5m";
+"Write 1h" = "Write 1h";
+"Weekly totals · faded weeks are partial" = "Weekly totals · faded weeks are partial";
+"Codex %@ · Claude %@ of cost" = "Codex %@ · Claude %@ of cost";
+"vs previous %ld days: %@ (%@)" = "vs. prior %ld days: %@ (%@)";
+"Active hours" = "Active hours";
+"Active share" = "Active share";
+"Responses per hour" = "Replies / hour";
+"%@ %@ · active in %ld of %ld weeks" = "%@ %@ · active %ld of %ld weeks";
+"%@ %@ · %@ responses per hour" = "%@ %@ · %@ replies/hr";
+"Busiest time: %@ %@" = "Peak hour: %@ %@";
+"Most active weekday: %@" = "Busiest day: %@";
+"Local time, from single responses. Records older than 400 days are kept as daily totals and are not shown here." = "Local time from per-reply logs. Records older than 400 days are stored as daily totals and omitted here.";
+"No single-response records in this period." = "No per-reply records in this period.";
+"Models" = "Models";
+"Share of responses" = "Reply share";
+"Other" = "Other";
+"Dated versions are grouped with their model. Shares count responses, so unpriced models are included." = "Dated releases are grouped under their base model. Includes unpriced models.";
+"%@ tokens" = "%@ tokens";
+"Cache" = "Cache";
+"Saved by cache reads" = "Saved by cache";
+"Extra cost of cache writes" = "Cache write cost";
+"Net savings" = "Net savings";
+"Compared with paying the uncached input price for the same tokens. Unpriced models are left out." = "Compared to paying full input price for the same tokens. Excludes unpriced models.";
+"5-hour quota burn" = "5-hour burn rate";
+"Typical burn" = "Typical burn";
+"%@ per hour" = "%@ / hr";
+"Cycles that reached the limit" = "Cycles that hit the limit";
+"%ld of %ld" = "%ld of %ld";
+"Median time to the limit" = "Median time to limit";
+"From %ld cycles with at least 3 readings over 30 minutes or more. Quota history is kept for 90 days; Claude is read once per refresh." = "Based on %ld cycles (3+ readings over 30+ min). Quota history is kept for 90 days.";
+"Not enough quota readings in this period." = "Not enough quota data in this period.";
+"Cycle detail" = "Cycle detail";
+"%ldh" = "%ldh";
+"Cost details" = "Cost breakdown";
+"Increase" = "Increase";
+"Decrease" = "Decrease";
+"All compares the last 30 days with the 30 before." = "All compares the last 30 days against the prior 30.";
+"Too few responses to compare." = "Too few replies to compare.";
+"The trend needs at least 14 days in the range." = "Needs at least 14 days for a trend.";
+
+
+/* Settings regroup */
+"Focus" = "Focus";
+"Style" = "Style";
+"More looks…" = "More themes…";
+"Current look" = "Current theme";
+"Accounts shown" = "Visible accounts";
+"Widget" = "Widget";
+"Show %@ in the menu panel" = "Show %@ in menu panel";
+"Show %@ in the widget" = "Show %@ in widget";
+"Notify when the timer ends" = "Notify when done";
+"Cost trend" = "Cost trend";
+"Floating timer" = "Floating timer";
+"Floating oven" = "Floating oven";
+"See replies, tokens and estimated cost when a session ends." = "Shows replies, tokens, and estimated cost when a session ends.";
+"Your receipt shows replies, tokens and estimated cost for each bake." = "Shows a receipt with replies, tokens, and estimated cost after each bake.";
+"Default duration (minutes)" = "Default duration (min)";
+"End of session" = "When finished";
+"Today’s activity appears here tomorrow. Try a wider range or another account." = "Today's data appears here tomorrow. Try a wider range or another account.";
+"Choose another date or check your Codex and Claude folders in Accounts." = "Try another date or check your folders in Accounts.";
+"Choose another period or check your data folders in Accounts." = "Try another period or check your folders in Accounts.";
+"Fit entire report" = "Fit whole report";
+"Fit width" = "Fit width";
+"Top models · Tokens" = "Top models · Tokens";
+"Monthly tokens" = "Monthly tokens";
+"%@ · Records %@ – %@" = "%@ · %@ – %@";
+"Updated on %@" = "Updated %@";
+"Outlined days are outside the recorded range." = "Outlined days are outside saved history.";
+"View reports" = "Reports";
+"Tablecloth" = "Tablecloth";
+"Plain" = "Plain";
+"Gingham" = "Gingham";
+"Sage plaid" = "Sage plaid";
+"Blue stripe" = "Blue stripe";
+"Account details" = "Account details";
+"Save backup…" = "Save backup…";
+"Backup saved to %@" = "Backup saved to %@";
+"Backup & restore" = "Backup & restore";
+"Save usage and quota history separately from the app. The file is unencrypted and may include local paths. It excludes chats and sign-in credentials." = "Export usage and quota history to a standalone file. Unencrypted and may contain local file paths; excludes chats and credentials.";
+"Restore backup…" = "Restore backup…";
+"Restore history" = "Restore history";
+"Backup created" = "Created";
+"Date range" = "Date range";
+"Missing responses" = "New replies to add";
+"Missing quota samples" = "New quota readings";
+"%ld older records fall outside your history retention period or the 90-day quota window." = "%ld older records fall outside your retention window and will be skipped.";
+"Only missing records will be added. Existing history and settings are kept." = "Only missing records are merged. Existing history and settings stay untouched.";
+"Restore" = "Restore";
+"Added %ld responses and %ld quota samples." = "Added %ld replies and %ld quota readings.";
+"This backup is damaged or uses an unsupported format." = "Backup file is damaged or unsupported.";
+"The history backup exceeds the 512 MB limit." = "Backup exceeds the 512 MB limit.";
+"Account ordering differs on this Mac. Nothing was imported." = "Account order doesn't match this Mac. Import cancelled.";
+"Some daily totals overlap existing replies. Import stopped to avoid double counting." = "Daily totals overlap existing replies. Import cancelled to avoid duplicates.";
+"Only quota history was added. Check disk space and retry the restore." = "Only quota history was restored. Check free disk space and try again.";
+"There is no saved history to back up yet." = "No saved history to back up yet.";
+"Backups you saved separately, settings, account names and prices will be kept." = "Standalone backups, settings, account names, and custom prices won't be touched.";
+"%ld responses have no remaining logs. Save a backup first to recover them later." = "%ld replies no longer have local logs. Save a backup first if you want to keep them.";
+"Background color" = "Background";
+"History backup" = "History backup";
+"Oat" = "Oat";
+"Mint" = "Mint";
+"Mist blue" = "Mist blue";
+"Lilac" = "Lilac";
+
+"View usage" = "Usage";
+
+"More actions" = "More actions";
+
+"Nommeter · Usage" = "Nommeter · Usage";
+
+"Nommeter · Settings" = "Nommeter · Settings";
+
+"Usage details" = "Usage details";
+
+"Settings…" = "Settings…";
+
+"Stamp the receipt" = "Stamp receipt";
+
+
+"Hide costs" = "Hide costs";
+
+"Show token counts instead of API-equivalent costs in the panel, charts, reports and receipts. Prices stay in Settings → Prices." = "Show token counts instead of API-equivalent costs everywhere. Pricing stays in Settings → Pricing.";
+
+"Token trend" = "Token trend";
+
+"See replies and tokens when a session ends." = "Shows replies and tokens when a session ends.";
+
+"Your receipt shows replies and tokens for each bake." = "Shows a receipt with replies and tokens after each bake.";
+
+"Hourly tokens" = "Hourly tokens";
+
+"Tokens per active day" = "Tokens / active day";
+
+"Codex %@ · Claude %@ of tokens" = "Codex %@ · Claude %@ of tokens";
+
+"Dated versions are grouped with their model." = "Dated releases are grouped under their base model.";
+
+"Read from cache" = "Cache read";
+
+"Written to cache" = "Cache write";
+
+"Token details" = "Token breakdown";
+
+"Token change waterfall" = "Token change breakdown";
+
+"Response token concentration" = "Token concentration";
+
+"Change in daily tokens" = "Daily token trend";
+
+"Token distribution by weekday" = "Tokens by weekday";
+
+"No model's token use changed." = "No model's token usage changed.";
+
+"No tokens in this period." = "No tokens in this period.";
+
+"The top %@ of %@ responses account for %@ of tokens." = "Top %@ of %@ replies make up %@ of total tokens.";
+
+"Response share" = "Reply share";
+
+"Token share" = "Token share";
+
+"Responses, most tokens first" = "Replies, most tokens first";
+
+"Cumulative tokens" = "Cumulative tokens";
+
+"Token change vs previous weekly period · %@" = "vs. prior week · %@";
+
+"Token change vs previous monthly period · %@" = "vs. prior month · %@";
+
+"Token change vs previous yearly period · %@" = "vs. prior year · %@";
+
+/* Menu panel layout */
+"Minimal" = "Minimal";
+"Everyday" = "Everyday";
+"Full" = "Full";
+"Codex limits" = "Codex limits";
+"Usage summary" = "Usage summary";
+"Usage trend" = "Usage trend";
+"This week’s report" = "Weekly report";
+"Customize panel" = "Customize panel";
+"Customize panel…" = "Customize panel…";
+"Drag to reorder. Turn off a module to hide it." = "Drag to reorder. Toggle off to hide.";
+"Choose at least one module." = "Keep at least one module enabled.";
+"Account switches also update Dashboard → Accounts. Widgets stay unchanged." = "Account toggles sync with Dashboard → Accounts. Widgets aren't affected.";
+"Restore defaults" = "Reset defaults";
+"Apply layout" = "Apply layout";
+"Move up" = "Move up";
+"Move down" = "Move down";
+"Modules and order" = "Modules & order";
+
+/* Dashboard */
+"Dashboard" = "Dashboard";
+"Nommeter · Dashboard" = "Nommeter";
+"Overview" = "Overview";
+"Statistics" = "Statistics";
+"This week" = "This week";
+"That week" = "That week";
+"%ld active days out of 30" = "Active %ld of 30 days";
+"Weekly report" = "Weekly report";
+"View this week for all accounts" = "Open weekly report for all accounts";
+"%@ replies" = "%@ replies";
+"Previous day" = "Previous day";
+"Next day" = "Next day";
+"Daily estimated cost" = "Daily cost";
+"No limits reported for this selection." = "No limits for this selection.";
+"Weekly report (all)" = "Weekly report (all)";
+"30 days · Click a day" = "30 days · Click to inspect";
+"Show this day’s usage" = "Inspect this day";
+"Back" = "Back";
+"Check Claude limits" = "Check Claude limits";
+"Quota history" = "Quota history";
+"View daily usage" = "Daily usage";
+"View account usage" = "Account usage";
+"Style & layout" = "Style & layout";
+
+"Always show in Dock" = "Always show in Dock";
+
+"Otherwise the Dock icon appears only while this window is open. Click it to open the dashboard." = "When off, the Dock icon appears only while this window is open.";
+
+"Step %ld of %ld" = "Step %ld of %ld";
+
+"Language and time" = "Language & time";
+
+"Codex logs found" = "Codex logs found";
+
+"Claude Code logs found" = "Claude Code logs found";
+
+"Claude limits received" = "Claude limits connected";
+
+"No Codex logs yet" = "No Codex logs yet";
+
+"No Claude Code logs yet" = "No Claude Code logs yet";
+
+"No Claude limits yet" = "No Claude limits yet";
+
+"The mod is already working. Nothing to install." = "Plugin is active. Nothing else to install.";
+
+"The mod runs inside Claude Code. It saves the limit numbers Claude Code reports and reads only your plan type from ~/.claude.json, never conversations. It makes no network request by default; the optional periodic lookup in Accounts → Claude has Claude Code ask Anthropic every 15 minutes." = "Runs inside Claude Code. Saves only reported limits and reads your plan tier from ~/.claude.json, never chats. Offline by default; optional 15-minute checks can be enabled in Accounts → Claude.";
+
+"Install the mod in a terminal, then restart Claude Code:" = "Install the plugin in Terminal, then restart Claude Code and send one message:";
+
+"If you use Claude Code later, install the mod in a terminal, then restart Claude Code:" = "If you use Claude Code later, install the plugin in Terminal, restart Claude Code, and send one message:";
+
+"Copy" = "Copy";
+
+
+"Pick a style" = "Pick a style";
+
+"Warm and playful, with interactive meters and the focus oven." = "Warm bakery theme with interactive meters and a focus oven.";
+
+"Plain macOS look with bars and a Pomodoro timer." = "Clean native macOS style with bars and a Pomodoro timer.";
+
+"You're set" = "All set";
+
+"Skip guide" = "Skip";
+
+"Continue" = "Continue";
+
+"Start using Nommeter" = "Start using Nommeter";
+
+
+
+"Here is where to find things." = "Here's where to find everything:";
+
+"This window" = "This window";
+
+"Widgets" = "Widgets";
+
+"This guide" = "This guide";
+
+"Click the Nommeter icon at the top of the screen for limits and today's usage." = "Click the Nommeter icon in the menu bar for live limits and today's usage.";
+
+"Overview, statistics and reports, plus style, accounts and settings in the sidebar. While it's open, Nommeter is in the Dock." = "Overview, stats, reports, style, accounts, and settings in the sidebar.";
+
+"Right-click the desktop, choose Edit Widgets and search for Nommeter." = "Right-click the desktop → Edit Widgets, then search Nommeter.";
+
+"Run it again any time from Settings." = "Reopen anytime from Settings.";
+
+"First, which language do you read and which clock do you live by? Then the ledger adds up right." = "Let's start with your language and time zone so daily totals line up.";
+
+"Claude's limits need a little helper to bring them over." = "Claude Code needs a small plugin to report limits.";
+
+"How should the shop look? You decide." = "Choose how you'd like the menu panel to look. You can switch anytime.";
+
+"I'm Nom, keeper of this little biscuit shop. Let's get it open together — it only takes a minute." = "Hi, I'm Nom. Let's get your shop set up. It only takes a minute.";
+
+"We're open!" = "We're open!";
+
+"Fresh numbers are on the counter. Here is where to find things." = "Setup is complete. Here's where to find everything:";
+
+"Let's open up" = "Get started";
+
+"Run tutorial" = "Open guide";
+
+"Tutorial" = "Setup guide";
+
+
+
+"Account names" = "Account names";
+
+"Optional. Leave a name empty to use the plan name." = "Optional. Leave blank to use the plan name.";
+
+"Night and other skins, plus the panel layout, are in Style & layout in the sidebar." = "More themes and panel layout options are in Style & layout.";
+
+"Meter" = "Meter";
+
+"Want a little bell when the biscuit tin is running low?" = "Choose when to get notified and how Nommeter starts.";
+
+"Alerts and startup" = "Alerts & startup";
+
+"Everything here can be changed later in Settings." = "You can change any of these later in Settings.";
+
+
+"When the pace so far would use a limit up before it resets." = "Alert when current pace will hit the limit before reset.";
+
+"Once it ran low, tell me when it's full again." = "Notify on reset only after running low.";
+
+
+"This is how the menu bar panel looks. Changes show right away." = "Live preview of your menu panel. Changes apply immediately.";
+
+"Tell me when a limit is full again." = "Notify whenever a limit resets.";
+
+"Pick the levels in Settings → Notifications." = "Choose thresholds in Settings → Notifications.";
+
+"At %@ left." = "At %@ left.";
+
+"After the next Claude Code reply, \"No Claude limits yet\" turns green automatically. Plans without usage limits, such as API keys, never report any. You can also skip this and install later." = "Status turns green automatically after the next Claude Code reply (API-key plans don't report limits). You can skip this and set it up later.";
+
+"Walk through language, accounts, style, alerts and startup again." = "Revisit language, accounts, style, alerts, and startup.";
+
+"Every app uses that shortcut. Add ⌃ or ⌥, or pick another key." = "That shortcut is reserved by macOS. Add ⌃ or ⌥, or choose another key.";
+
+/* WorkBuddy usage */
+"Cache write" = "Cache write";
+"Log folder" = "Log folder";
+"Choose another date or check your log folders in Accounts." = "Try another date or check your log folders in Accounts.";
+"WorkBuddy usage is read from local session logs." = "Usage is read from local WorkBuddy session logs.";
+"No WorkBuddy usage found yet." = "No WorkBuddy usage found yet.";
+"Refresh usage" = "Refresh";
+"Track AI usage and plan limits on your Mac." = "Track AI usage and plan limits on your Mac.";
+"Reads only usage fields from local logs. Never parses conversations or code." = "Reads only usage fields from local logs. Never parses conversations or code.";
+"View WorkBuddy usage" = "WorkBuddy usage";
+"Excludes %@ tokens without a known price." = "Excludes %@ unpriced tokens.";
+
+/* Antigravity usage */
+"Antigravity usage is read from local session transcripts. Plan limits come from the optional agy CLI companion helper and may change if the CLI changes." = "Usage is read from local transcripts. Plan limits come from the optional agy CLI helper and may be unstable if the CLI changes.";
+"Limits file" = "Limits file";
+"Show limits in menu panel" = "Show limits in menu panel";
+"Last limits update" = "Last updated";
+"Limits may be out of date. Re-run ./antigravity-companion/install.sh or check that agy is signed in." = "Limits may be stale. Re-run ./antigravity-companion/install.sh or verify agy sign-in.";
+"The background helper hasn't answered the latest refresh request. Check Login Items & Extensions, re-run ./antigravity-companion/install.sh, or check that agy is signed in." = "The background helper hasn't answered the latest refresh request. Check Login Items & Extensions, re-run ./antigravity-companion/install.sh, or verify agy sign-in.";
+"No Antigravity limits file found yet. Install agy and run ./antigravity-companion/install.sh to record limits offline." = "No limits file found yet. Install agy and run ./antigravity-companion/install.sh to record limits locally.";
+"Antigravity limits may be out of date" = "Antigravity limits may be stale";
+"Check Antigravity limits" = "Check Antigravity limits";
+"No Antigravity usage found yet." = "No Antigravity usage found yet.";
+"View Antigravity usage" = "Antigravity usage";
+
+/* OpenCode usage */
+"OpenCode usage is read from its local session database. Plan limits aren't included because OpenCode doesn't record them there." = "Usage is read from OpenCode's local database. Plan limits aren't logged there.";
+"Database" = "Database";
+"No OpenCode usage found yet." = "No OpenCode usage found yet.";
+"View OpenCode usage" = "OpenCode usage";
+
+/* Copilot CLI usage */
+"Copilot CLI usage is read from local session logs. Monthly premium request limits aren't logged locally." = "Usage is read from Copilot CLI session logs. Monthly premium request limits aren't logged locally.";
+"No Copilot CLI usage found yet." = "No Copilot CLI usage found yet.";
+"View Copilot CLI usage" = "Copilot CLI usage";
+
+/* Qwen Code and Kimi CLI usage */
+"Qwen Code usage is read from local session logs. Plan limits aren't logged locally." = "Qwen Code totals include chat replies and automatic memory extraction. Plan limits aren't logged locally.";
+"No Qwen Code usage found yet." = "No Qwen Code usage found yet.";
+"View Qwen Code usage" = "Qwen Code usage";
+"Kimi CLI usage is read from local session logs. Plan limits aren't logged locally." = "Usage is read from local Kimi CLI session logs. Plan limits aren't logged locally.";
+"No Kimi CLI usage found yet." = "No Kimi CLI usage found yet.";
+"View Kimi CLI usage" = "Kimi CLI usage";
+"DeepSeek Harness reads usage from local sessions. Plan limits aren't logged locally." = "Usage comes from local DeepSeek Harness sessions. Plan limits aren't logged locally.";
+"Gemini CLI reads usage from local sessions. Plan limits aren't logged locally." = "Usage comes from local Gemini CLI sessions. Plan limits aren't logged locally.";
+"View DeepSeek Harness usage" = "DeepSeek Harness usage";
+"View Gemini CLI usage" = "Gemini CLI usage";
+"Start a DeepSeek Harness session, then refresh here." = "Start a DeepSeek Harness session, then refresh here.";
+"Start a Gemini CLI session, then refresh here." = "Start a Gemini CLI session, then refresh here.";
+
+/* Accounts page: source list and per-source settings */
+"Other sources" = "Other sources";
+"Off" = "Off";
+"Count usage and cost" = "Count usage and cost";
+"Off: left out of totals, charts and reports after the next refresh. Saved history is kept." = "Off: left out of totals, charts and reports after the next refresh. Saved history is kept.";
+"Show in menu panel" = "Show in menu panel";
+"Limits only. Switching a single account is done in its row below." = "Limits only. Switching a single account is done in its row below.";
+"Names can be set once Claude Code has reported its limits." = "Names can be set once Claude Code has reported its limits.";
+"Limits" = "Limits";
+"Plan" = "Plan";
+"Files" = "Files";
+"View %@ usage" = "View %@ usage";
+"No %@ usage found yet." = "No %@ usage found yet.";
+"Remove from list" = "Remove from list";
+"It stays available under Other sources." = "It stays available under Other sources.";
+"Add to list" = "Add to list";
+"These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Add one to the list to see its folder and details." = "These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Add one to the list to see its folder and details.";
+"Last used %@" = "Last used %@";
+"Not counted" = "Not counted";
+"No usage found yet" = "No usage found yet";
+"To mute one account, use its row in Accounts." = "To mute one account, use its row in Accounts.";
+"Collapse all" = "Collapse all";
+
+/* Accounts: status, extra folders, source history */
+"%@ had no saved history." = "%@ had no saved history.";
+"This will remove %ld saved responses and %ld quota samples." = "This will remove %ld saved responses and %ld quota samples.";
+"A safety copy is saved first and kept for %ld days. Restore it in Settings → Data." = "A safety copy is saved first and kept for %ld days. Restore it in Settings → Data.";
+"Ask for new limits every" = "Ask for new limits every";
+"Check Antigravity limits every %ld minutes?" = "Check Antigravity limits every %ld minutes?";
+"Checked when you open the menu or the main window and the numbers are older than this." = "Checked when you open the menu or the main window and the numbers are older than this.";
+"Choose the folder that holds %@’s data." = "Choose the folder that holds %@’s data.";
+"Claude Code is in use but the mod has not reported for a while, for example after a Claude Code update." = "Claude Code is in use but the mod has not reported for a while, for example after a Claude Code update.";
+"Claude Code usage is found, but no limits have been reported yet. Start a Claude Code session with the mod installed (see the tutorial)." = "Claude Code usage is found, but no limits have been reported yet. Start a Claude Code session with the mod installed (see the tutorial).";
+"Claude mod" = "Claude mod";
+"Clear one source" = "Clear one source";
+"Clear the saved history of %@?" = "Clear the saved history of %@?";
+"Cleared %@ · kept until %@" = "Cleared %@ · kept until %@";
+"Cleared %ld responses and %ld quota samples for %@. A safety copy is kept for %ld days." = "Cleared %ld responses and %ld quota samples for %@. A safety copy is kept for %ld days.";
+"Clear…" = "Clear…";
+"Details" = "Details";
+"Extra folders" = "Extra folders";
+"Forgets the saved history of just that source. A safety copy is kept for 30 days and can be restored below." = "Forgets the saved history of just that source. A safety copy is kept for 30 days and can be restored below.";
+"I understand the history of this source will be removed from the totals." = "I understand the history of this source will be removed from the totals.";
+"Last report" = "Last report";
+"Last usage" = "Last usage";
+"No %@ logs were found in this folder." = "No %@ logs were found in this folder.";
+"No limits reported yet." = "No limits reported yet.";
+"Nothing to read yet. If you use this tool with its data in another folder, add that folder below." = "Nothing to read yet. If you use this tool with its data in another folder, add that folder below.";
+"Only missing records are added. Existing history is kept." = "Only missing records are added. Existing history is kept.";
+"Only this source is cleared. A safety copy is saved first. Only wanting it out of the totals? Turn off “Count usage and cost” in Accounts instead; nothing is deleted." = "Only this source is cleared. A safety copy is saved first. Only wanting it out of the totals? Turn off “Count usage and cost” in Accounts instead; nothing is deleted.";
+"Refresh limits now" = "Refresh limits now";
+"Refresh" = "Refresh";
+"Responses counted" = "Responses counted";
+"Restore %@’s history?" = "Restore %@’s history?";
+"Restore…" = "Restore…";
+"Source" = "Source";
+"Status" = "Status";
+"The mod runs inside Claude Code and saves only the limit numbers and your plan type." = "The mod runs inside Claude Code and saves only the limit numbers and your plan type.";
+"These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Open one with the arrow for its folder, status and settings, or add it to the list." = "These sources only report usage. The switch counts them in totals, charts and reports; saved history is kept. Open one with the arrow for its folder, status and settings, or add it to the list.";
+"Those still in logs on this Mac are read again. Those whose logs are gone are only kept in the safety copy." = "Those still in logs on this Mac are read again. Those whose logs are gone are only kept in the safety copy.";
+"Use %ld minutes" = "Use %ld minutes";
+"Found" = "Found";
+"Not found" = "Not found";
+"It then gets its own entry in the list on the left." = "It then gets its own entry in the list on the left.";
+"Pick the folder holding opencode.db (or a folder that has an opencode folder inside, like XDG_DATA_HOME). Files named opencode*.db are read." = "Pick the folder holding opencode.db (or a folder that has an opencode folder inside, like XDG_DATA_HOME). Files named opencode*.db are read.";
+"Pick the folder that contains session-state, the one COPILOT_HOME points to." = "Pick the folder that contains session-state, the one COPILOT_HOME points to.";
+"Pick the folder that contains sessions, the one KIMI_SHARE_DIR or KIMI_CODE_HOME points to." = "Pick the folder that contains sessions, the one KIMI_SHARE_DIR or KIMI_CODE_HOME points to.";
+"Pick the folder that contains brain, or the folders named antigravity… that hold it." = "Pick the folder that contains brain, or the folders named antigravity… that hold it.";
+"Only needed if you moved the tool's data. Apps opened from the Dock don't see your shell's environment variables, so the folder has to be added here. Only its logs are read." = "Only needed if you moved the tool's data. Apps opened from the Dock don't see your shell's environment variables, so the folder has to be added here. Only its logs are read.";
+"Asked the helper for new limits." = "Asked the helper for new limits.";
+"Already requested a moment ago — wait a few seconds, or check that the background helper is running." = "Already requested a moment ago — wait a few seconds, or check that the background helper is running.";
+"The helper is not installed yet. Run ./antigravity-companion/install.sh in a terminal." = "The helper is not installed yet. Run ./antigravity-companion/install.sh in a terminal.";
+"Could not send the refresh request. Re-run ./antigravity-companion/install.sh to repair the helper." = "Could not send the refresh request. Re-run ./antigravity-companion/install.sh to repair the helper.";
+"Each check makes the helper run agy usage, which asks Google's servers for your limits. Very frequent checks can hit rate limits or look unusual on your account. Nommeter itself still makes no network connection." = "Each check makes the helper run agy usage, which asks Google's servers for your limits. Very frequent checks can hit rate limits or look unusual on your account. Nommeter itself still makes no network connection.";
+
+/* Accounts page, round 3 */
+"%@ folders" = "%@ folders";
+"A small plugin that runs inside Claude Code. While a session is open it saves the 5-hour and weekly limit numbers Claude Code reports into ~/.claude/nommeter/." = "A small plugin that runs inside Claude Code. While a session is open it saves the 5-hour and weekly limit numbers Claude Code reports into ~/.claude/nommeter/.";
+"A small script that ./antigravity-companion/install.sh puts in ~/.local/share/nommeter/. It gets your limits from the official agy command, agy usage --json, which uses no tokens." = "A small script that ./antigravity-companion/install.sh puts in ~/.local/share/nommeter/. It gets your limits from the official agy command, agy usage --json, which uses no tokens.";
+"Antigravity helper" = "Antigravity helper";
+"Antigravity keeps its sessions in ~/.gemini. Only add a folder to read logs you moved or copied from another Mac. They are counted with the same account." = "Antigravity keeps its sessions in ~/.gemini. Only add a folder to read logs you moved or copied from another Mac. They are counted with the same account.";
+"Any limits when agy is not installed or not signed in." = "Any limits when agy is not installed or not signed in.";
+"Anything while Claude Code is closed: the numbers update only while a session is open." = "Anything while Claude Code is closed: the numbers update only while a session is open.";
+"Asking Google for your limits uses agy’s own sign-in, so that part goes online. Nommeter itself has no network access." = "Asking Google for your limits uses agy’s own sign-in, so that part goes online. Nommeter itself has no network access.";
+"Copilot CLI keeps its data in ~/.copilot. Only add a folder if you moved it: choose the folder that contains session-state. Only its logs are read." = "Copilot CLI keeps its data in ~/.copilot. Only add a folder if you moved it: choose the folder that contains session-state. Only its logs are read.";
+"Every minute or two it also saves a “still alive” time, so Nommeter can tell you when it has stopped reporting." = "Every minute or two it also saves a “still alive” time, so Nommeter can tell you when it has stopped reporting.";
+"Hidden from the list" = "Hidden from the list";
+"How the Antigravity helper works and what it can access" = "How the Antigravity helper works and what it can access";
+"How the Claude mod works and what it can access" = "How the Claude mod works and what it can access";
+"Kimi CLI keeps its sessions in ~/.kimi (or ~/.kimi-code). Only add a folder if you moved them: choose the folder that contains sessions. Only its logs are read." = "Kimi CLI keeps its sessions in ~/.kimi (or ~/.kimi-code). Only add a folder if you moved them: choose the folder that contains sessions. Only its logs are read.";
+"Limits come from an optional helper and may change if the agy command changes. Usage is read from local session logs." = "Limits come from an optional helper and may change if the agy command changes. Usage is read from local session logs.";
+"More sources" = "More sources";
+"Nommeter can read ~/.gemini/nommeter/ and write only the request file and your refresh-interval choice inside its requests folder. The script sits where Nommeter can’t write, so the app can’t change what runs outside its sandbox." = "Nommeter can read ~/.gemini/nommeter/ and write only the request file and your refresh-interval choice inside its requests folder. The script sits where Nommeter can’t write, so the app can’t change what runs outside its sandbox.";
+"Nommeter only reads those files. It never talks to Claude Code or Anthropic itself." = "Nommeter only reads those files. It never talks to Claude Code or Anthropic itself.";
+"OpenCode keeps its data in ~/.local/share/opencode. Only add a folder if you moved it: choose the folder that contains opencode.db. Only its logs are read." = "OpenCode keeps its data in ~/.local/share/opencode. Only add a folder if you moved it: choose the folder that contains opencode.db. Only its logs are read.";
+"It also installs a small Antigravity plugin, nommeter-limits, that the app, the IDE and agy all load. When a reply ends it only checks how old the numbers are and, if they are older than the time above, touches a request file." = "It also installs a small Antigravity plugin, nommeter-limits, that the app, the IDE and agy all load. When a reply ends it only checks how old the numbers are and, if they are older than the time above, touches a request file.";
+"Otherwise it runs only when asked: a background item with no timer starts it when the request file changes, at most once a minute." = "Otherwise it runs only when asked: a background item with no timer starts it when the request file changes, at most once a minute.";
+"Reads your plan type (Pro, Max, Team, Enterprise) from ~/.claude.json: only the organization type and rate-limit tier." = "Reads your plan type (Pro, Max, Team, Enterprise) from ~/.claude.json: only the organization type and rate-limit tier.";
+"Refresh now" = "Refresh now";
+"The script runs outside the sandbox and saves limits in ~/.gemini/nommeter/. Installation adds the script in ~/.local/share/nommeter/, a LaunchAgent in ~/Library/LaunchAgents/, an agy status line and a plugin in ~/.gemini/config/plugins/." = "The script runs outside the sandbox and saves limits in ~/.gemini/nommeter/. Installation adds the script in ~/.local/share/nommeter/, a LaunchAgent in ~/Library/LaunchAgents/, an agy status line and a plugin in ~/.gemini/config/plugins/.";
+"Show in list" = "Show in list";
+"Hide from list" = "Hide from list";
+"It stays available under More sources." = "It stays available under More sources.";
+"There is no timer. The helper checks when you open the menu or the main window, and when a reply finishes in Antigravity, only if the numbers are older than this." = "There is no timer. The helper checks when you open the menu or the main window, and when a reply finishes in Antigravity, only if the numbers are older than this.";
+"These have their own limits and settings. They are only hidden from the list on the left; nothing else changes." = "These have their own limits and settings. They are only hidden from the list on the left; nothing else changes.";
+"These sources only report usage from local logs, and support for them is still in testing, so they may be unstable. The switch counts them in totals, charts and reports; saved history is kept." = "These sources only report usage from local logs, and support for them is still in testing, so they may be unstable. The switch counts them in totals, charts and reports; saved history is kept.";
+"To remove it, run ./antigravity-companion/uninstall.sh." = "To remove it, run ./antigravity-companion/uninstall.sh.";
+"Usage-only sources" = "Usage-only sources";
+"Which account the numbers belong to. The Antigravity app and the IDE don’t log it, and agy can switch accounts, so everything counts as one account." = "Which account the numbers belong to. The Antigravity app and the IDE don’t log it, and agy can switch accounts, so everything counts as one account.";
+"While you use agy in a terminal, a status-line hook records the numbers too. Installing adds that hook to agy’s settings file." = "While you use agy in a terminal, a status-line hook records the numbers too. Installing adds that hook to agy’s settings file.";
+"With the periodic lookup, its only network contact is Anthropic’s usage address, made by Claude Code with its own sign-in. The mod gets an opaque handle, never a token." = "With the periodic lookup, its only network contact is Anthropic’s usage address, made by Claude Code with its own sign-in. The mod gets an opaque handle, never a token.";
+"With “Session + periodic lookup”, the mod also asks Claude Code every 15 minutes to look up your usage at Anthropic, which adds model-specific weekly limits." = "With “Session + periodic lookup”, the mod also asks Claude Code every 15 minutes to look up your usage at Anthropic, which adds model-specific weekly limits.";
+"Writes only inside ~/.claude/nommeter/." = "Writes only inside ~/.claude/nommeter/.";
+"Your conversations, prompts and code." = "Your conversations, prompts and code.";
+"Your email, sign-in credentials and conversations. The file holds only model group names, window lengths, percentages, reset times and plan tier." = "Your email, sign-in credentials and conversations. The file holds only model group names, window lengths, percentages, reset times and plan tier.";
+"Your name, email, account or organization IDs, and sign-in tokens." = "Your name, email, account or organization IDs, and sign-in tokens.";
+"How it works" = "How it works";
+"What it can do" = "What it can do";
+"What it can't see" = "What it can't see";
+"OpenCode usage is read from its local session database." = "OpenCode usage is read from its local session database.";
+"Copilot CLI usage is read from local session logs. Local logs don't show plan limits." = "Copilot CLI usage is read from local session logs. Local logs don't show plan limits.";
+"Qwen Code usage is read from local session logs. Local logs don't show plan limits." = "Qwen Code usage is read from local session logs. Local logs don't show plan limits.";
+"Kimi CLI usage is read from local session logs. Local logs don't show plan limits." = "Kimi CLI usage is read from local session logs. Local logs don't show plan limits.";
+"DeepSeek Harness usage is read from local session logs. Local logs don't show plan limits." = "DeepSeek Harness usage is read from local session logs. Local logs don't show plan limits.";
+"Gemini CLI usage is read from local session logs. Local logs don't show plan limits." = "Gemini CLI usage is read from local session logs. Local logs don't show plan limits.";
+"Adding another folder isn't supported for this source yet." = "Adding another folder isn't supported for this source yet.";
+"Show in widget" = "Show in widget";
+"The quota widget has room for three rows. Each model group counts as one." = "The quota widget has room for three rows. Each model group counts as one.";
+"Model groups" = "Model groups";
+"Expand all" = "Expand all";
+
+/* Antigravity parity */
+"Antigravity limits" = "Antigravity limits";
+"One account only. Make sure agy is signed in to the same Google account as the Antigravity app or IDE: signing in to another one replaces these limits, and usage from both accounts is counted together." = "One account only. Make sure agy is signed in to the same Google account as the Antigravity app or IDE: signing in to another one replaces these limits, and usage from both accounts is counted together.";
+"Antigravity was used %@, but its helper hasn't reported since %@. Check Dashboard → Accounts → Antigravity." = "Antigravity was used %@, but its helper hasn't reported since %@. Check Dashboard → Accounts → Antigravity.";
+"Antigravity logs found" = "Antigravity logs found";
+"No Antigravity logs yet" = "No Antigravity logs yet";
+"Antigravity limits received" = "Antigravity limits received";
+"No Antigravity limits yet" = "No Antigravity limits yet";
+
+/* OpenCode codenamed models */
+"OpenCode sometimes runs a model under a codename until its maker reveals it. Those tokens count towards OpenCode totals, but Nommeter doesn't guess the model or a price: they stay out of model breakdowns unless you show them below." = "OpenCode sometimes runs a model under a codename until its maker reveals it. Those tokens count towards OpenCode totals, but Nommeter doesn't guess the model or a price: they stay out of model breakdowns unless you show them below.";
+"Show codenamed models by name" = "Show codenamed models by name (counted, not billed)";
+"Codenamed models appear in model breakdowns by their codename. They stay unpriced, so only their token counts are shown." = "Codenamed models appear in model breakdowns by their codename. They stay unpriced, so only their token counts are shown.";
+
+/* Onboarding platform flow */
+"Which platforms do you use? We'll set up only the ones you pick." = "Which platforms do you use? We'll set up only the ones you pick.";
+"Choose your platforms" = "Choose your platforms";
+"Codex, Claude Code and Antigravity are the main platforms with both usage and plan limits." = "Codex, Claude Code, and Antigravity are the main platforms tracking both usage and plan limits.";
+"Local logs & limits · Ready out of the box" = "Local logs & limits · Ready out of the box";
+"Local logs · Plugin needed for limits" = "Local logs · Plugin needed for limits";
+"Local logs · Helper needed for limits" = "Local logs · Helper needed for limits";
+"Detected" = "Detected";
+"Also detected local logs for %@. They are counted automatically; manage them in Accounts → More sources." = "Also detected local logs for %@. They are counted automatically and can be managed in Accounts → More sources.";
+"Currently, %@ only track usage and are in beta." = "Currently, %@ only track usage and are in beta.";
+"Manage other local usage sources in Accounts → More sources." = "Manage other local usage sources in Accounts → More sources.";
+"Currently, these sources only track usage and are in beta." = "Currently, these sources only track usage and are in beta.";
+"Codex limits come straight from its logs — nothing extra to install." = "Codex limits come straight from its logs — nothing extra to install.";
+"Give your Codex accounts custom names if you like, or leave them blank to use the plan name." = "Give your Codex accounts custom names if you like, or leave them blank to use the plan name.";
+"Extra Codex folders can be added later in Accounts → Codex." = "Extra Codex folders can be added later in Accounts → Codex.";
+"Claude Code doesn't log its plan limits, so a small plugin brings them over." = "Claude Code doesn't log its plan limits, so a small plugin brings them over.";
+"Costs come from local logs; the optional Claude Code plugin reports 5-hour and weekly limits." = "Usage comes from local logs; the optional Claude Code plugin reports 5-hour and weekly limits.";
+"Antigravity's limits come from the official agy CLI helper — Nommeter itself stays offline." = "Antigravity's limits come from the official agy CLI helper — Nommeter itself stays offline.";
+"Costs come from local transcripts; the optional companion helper keeps 5-hour and weekly limits up to date." = "Usage comes from local transcripts; the optional companion helper keeps 5-hour and weekly limits up to date.";
+"The Antigravity helper is already working. Nothing to install." = "The Antigravity helper is already working. Nothing to install.";
+"Install the official agy CLI and the companion helper in a terminal:" = "Install the official agy CLI and the companion helper in a terminal:";
+"If you use Antigravity later, install agy and the companion helper in a terminal:" = "If you use Antigravity later, install agy and the companion helper in a terminal:";
+"Once installed, \"No Antigravity limits yet\" turns green automatically. You can also skip this and set it up later in Accounts → Antigravity." = "Status turns green automatically once installed. You can skip this and set it up later in Accounts → Antigravity.";
+"Only Gemini is shown in the menu panel by default to keep it compact. Dashboard always shows all groups, and you can change this anytime in Accounts → Antigravity." = "Only Gemini is shown in the menu panel by default to keep it compact. Dashboard always shows all groups, and you can change this anytime in Accounts → Antigravity.";
+"Butter cookie" = "Butter cookie";
+"Strawberry milk" = "Strawberry milk";
+"Matcha latte" = "Matcha latte";
+"Blueberry cream" = "Blueberry cream";
+"Taro pudding" = "Taro pudding";
+"Vanilla milk" = "Vanilla milk";
+"Hot chocolate" = "Hot chocolate";
+"History changed. Review the counts and try again." = "History changed. Review the counts and try again.";
+"Could not restore quota history on disk. A safety copy is available in Data." = "Could not restore quota history on disk. A safety copy is available in Data.";
+"Standard prices" = "Standard prices";
+"Find a model" = "Find a model";
+"Edit…" = "Edit…";
+"Input %@ · Output %@" = "Input %@ · Output %@";
+"No matching models." = "No matching models.";
+"Show custom JSON file…" = "Show custom JSON file…";
+"Check the model ID and prices. Use nonnegative numbers." = "Check the model ID and prices. Use nonnegative numbers.";
+"Prices changed outside this editor. Reopen it and try again." = "Prices changed outside this editor. Reopen it and try again.";
+"Custom price" = "Custom price";
+"Model ID" = "Model ID";
+"USD per million tokens. Input and output are required. Leave cache read blank if unknown, or enter 0 if free." = "USD per million tokens. Input and output are required. Leave cache read blank if unknown, or enter 0 if free.";
+"Base rates" = "Base rates";
+"Cannot read your price file. Check the JSON before saving." = "Cannot read your price file. Check the JSON before saving.";
+"From %ld prompt tokens" = "From %ld prompt tokens";
+"From %@" = "From %@";
+"Cache writes" = "Cache writes";
+"Blank uses the input rate. Existing thresholds and multipliers are preserved." = "Blank uses the input rate. Existing thresholds and multipliers are preserved.";
+"Remove override…" = "Remove override…";
+"Remove override" = "Remove override";
+"Remove this custom price?" = "Remove this custom price?";
+"The standard price will apply if available." = "The standard price will apply if available.";
+"Save" = "Save";
+"This model already has a price. Select Edit in the list." = "This model already has a price. Select Edit in the list.";
+"Add price…" = "Add price…";
+"USD per million tokens. Custom prices apply to saved usage and future replies." = "USD per million tokens. Custom prices apply to saved usage and future replies.";
+"Input" = "Input";
+"5 minutes" = "5 minutes";
+"1 hour" = "1 hour";
+
+"Remote usage (Experimental)" = "Remote usage (Experimental)";
+"Preview a Codex usage export before adding it to history. Imported usage is listed under Remote Codex (unassigned)." = "Preview a Codex usage export before adding it to history. Imported usage is listed under Remote Codex (unassigned).";
+"Remote Codex (unassigned)" = "Remote Codex (unassigned)";
+"Preview remote usage…" = "Preview remote usage…";
+"Tokens to add" = "Tokens to add";
+"Duplicates skipped" = "Duplicates skipped";
+"Conflicts skipped" = "Conflicts skipped";
+"Outside history retention" = "Outside history retention";
+"Unreadable source logs" = "Unreadable source logs";
+"Import usage" = "Import usage";
+"Added %ld remote responses." = "Added %ld remote responses.";
+
+"SSH host alias" = "SSH host alias";
+"Copy export command" = "Copy export command";
+"1. Export from an SSH host" = "1. Export from an SSH host";
+"Enter an SSH alias you already use, then paste the command into Terminal on this Mac." = "Enter the name after Host in ~/.ssh/config, such as nd-tiny. Paste the copied command into Terminal on this Mac.";
+"2. Preview the export" = "2. Preview the export";
+"Find the JSON file in Nommeter Exports in your home folder." = "Find the JSON file in Nommeter Exports in your home folder.";

@@ -1,0 +1,10 @@
+{
+  "name": "nommeter-local",
+  "owner": { "name": "Nommeter contributors" },
+  "plugins": [
+    {
+      "name": "nommeter-limits",
+      "source": "./claude-mod"
+    }
+  ]
+}
